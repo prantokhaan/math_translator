@@ -1,386 +1,992 @@
 [
-    {
-        "en": " If the product of two consecutive positive integers is 10712, then how many factors does the smaller integer have?",
-        "bn": "দুইটি ক্রমিক ধনাত্বক পূর্ণসঙ্খ্যার গুণফল ১০৭১২ হলে, ছোট সংখ্যাটির উৎপাদক কয়টি?"
-    },
-    {
-        "en": "Tahmid, Juty and Niloy are playng a fun card game where cards named A-J are of 4 different colors and thus, a total of 40 cards. As per the rules of the game, each person takes 2 cards and if that 2 cards are of the same name, he will get points. First, Tahmid and Niloy take 2 cards each and see that all 4 cards are different. Now, the probability for Juty to get points can be written as m/n, where m and n care co-prime. What is the value of m+n?",
-        "bn": "তাহমিদ, জ্যোতি ও নিলয় একটি মজার কার্ড গেম খেলছে যেখানে A-J পর্যন্ত নামে লেখা। প্রতিটি নামের কার্ড ৪টি ভিন্ন রঙের করে মোট ৪০ টি কার্ড রয়েছে। খেলার নিয়মে প্রত্যেকে ২ টি করে কার্ড নিবে এবং ২ টি কার্ড একই নামের হলে সে পয়েন্ট পাবে। প্রথমে তাহমিদ ও নিলয় ২ টি কোকরে কার্ড নিলো এবং দেখলো ৪টি কার্ডই ভিন্ন ভিন্ন। এখন জ্যোতির পয়েন্ট পাওয়ার সম্ভাবনাকে m/n আকারে লেখা যায়, যেখানে m ও n পরস্পর সহমৌলিক সংখ্যা। m+n এর মান কত?"
-    },
-    {
-        "en": "The sum of three consequent terms of a geomtric series is 24*4/5 and multiplication is 64. If the common ratio is 1/5, then determine the sum to infinity of the series.",
-        "bn": "একটি গুণোত্তর ধারার তিনটি ক্রমিক পদের সমষ্টি ২৪(৪/৫) এবং গুণফল ৬৪। সাধারণ অনুপার ১/৫ হলে ধারাটির অসীমতক সমষ্টি নির্ণয় করো।"
-    },
-    {
-        "en": "1/2 of a property is distributed among 3 brothers; 1/3 of the property is distributed among 2 sisters. Mother receives 3/4 of the rest property. The remaining property has been donated for development of a school, the valuation of which is Taka 70,000.00. What is the valuation of the whole property?",
-        "bn": "একটি সম্পত্তির ১/২ অংশ ৩ ভাইয়ের মাঝে সমান ভাগে ভাগ করা হল। ১/৩ অংশ ২ বোনের মাঝে সমান ভাগে ভাগ করে দেয়া হলো। বাকী অংশের ৩/৪ অংশ মা পেল। অবশিষ্টাংশ একটি স্কুলের উন্নয়নের জন্য দান করা হলো যার মূল্য হলো ৭০,০০০ টাকা। মোট সম্পত্তির মূল্য কত? "
-    },
-    {
-        "en": "In a certain year, January had exactly four Tuesdays and four Saturdays. On what day did January 1 fall that year?",
-        "bn": "কোন এক বছরের জানুয়ারি মাসে চারটি মঙ্গলবার এবং চারটি শনিবার ছিল। ঐ বছরের জানুয়ারির এক তারিখ কি বার ছিল?"
-    },
-    {
-        "en": "One day, you wanted to have som date juice. But for that you have to go to your village. The only method of transportation is to take the bus. One day you went to the village, drank 4 glasses of juice and returned home. Your calculated that your total expense was 132 taka. Another day you along with your friend went to your village and had a total of 10 glasses of juice and came back to your home. That day your total expense was 294 taka. What is the bus fare from your house to you village?",
-        "bn": "একদিন তোমার মনে হলো, তুমি খেজুরের রস খেতে চাও। কিন্তু তা খাওয়ার জন্য তোমাকে গ্রামে যেতে হবে। তোমার বাসা হতে গ্রামে আসা যাওয়ার একমাত্র মাধ্যম হলো বাস। একদিন তুমি বেরইয়ে পড়লে এবং সেখানে ৪ গ্লাস রস খেয়ে বাসায় ফিরে এসে দেখলে তোমার ১৩২ টাকা খরচ হলো। আরেকদিন তুমি তোমার বন্ধুর সাথে গিয়ে দুইজন মিলে ১০ গ্লাস রস খেলে এবং ফিরে এসে দেখলে তোমাদের মোট ২৯৪ টাকা খরচ হয়েছে। তোমার বাসা হতে গ্রামে যাওয়ার বাসভাড়া কত? "
-    },
-    {
-        "en": "A magician gave you some pens on the first day. AFter that every day the magician gave twice as many pens as he gave the precious day. If you have a total of 60 pens on the 4th day, then how many pens did the magician give you on the first day?",
-        "bn": "তোমাকে এক জাদুকর প্রথমদিন কিছু সংখ্যক কলম দিলো। এরপর থেকে জাদুকর প্রতিদিন তোমাকে আগের দিন দেওয়া কলম সংখ্যার দ্বিগুণ সংখ্যক কলম দেয়। তুমি চতুর্থ দিন দেখলে যে তোমার কাছে ৬০ টি কলম আছে, তাহলে প্রথমদিন তোমাকে জাদুকর কতগুলো কলম দিয়েছিলো?"
-    },
-    {
-        "en": "Four corner points of a quadrilateral are P(5, 2), Q(-3, 2), R(4, -1) and S(-2, -1). Determine the area of that portion of quadrilateral PQRS which resides in the second quadrant.",
-        "bn": "একটি চতুর্ভুজের চারটি শীর্ষ বিন্দু হলো P(5, 2), Q(-3, 2), R(4, -1) এবং S(-2, -1) PQRS চতুর্ভুজের যে অংশ দ্বিতীয় চতুর্ভাগে অবস্থান করে তার ক্ষেত্রফল নির্ণয় কর। "
-    },
-    {
-        "en": "A definite amount of water is there in a water tank. There are three pipes connected to that tank: 5% of the definite amount of water can enter into the tank through the 1st pipe, 3% of the definite amount of water can come out from the tank through each of the 2nd and 3rd pipes.",
-        "bn": ""
-    },
-    {
-        "en": "Count the objects: If you have 3 red apples and 2 green apples, how many apples are there?",
-        "bn": "বস্তুগুলো গণনা করো: যদি তোমার কাছে ৩টি লাল আপেল এবং ২টি সবুজ আপেল থাকে, তাহলে কয়টি আপেল আছে?"
-    },
-    {
-        "en": "What will come next? 2, 4, 6, 8, __",
-        "bn": "এরপর কী আসবে? ২, ৪, ৬, ৮, ___"
-    },
-    {
-        "en": "Which one is bigger? 7 or 4?",
-        "bn": "কোনটি বড়? ৭ না ৪?"
-    },
-    {
-        "bn": "১৫ + ৭ কত?",
-        "en": "How much is 15 + 7?"
-    },
-    {
-        "en": " If the clock shows 3:30, how much after 30 minutes?",
-        "bn": " যদি ঘড়িতে ৩:৩০ দেখায়, তাহলে ৩০ মিনিট পর কত বাজে?"
-    },
-    {
-        "en": "Sara has 24 stickers. He gives 8 to his friend. How many stickers are left with him?",
-        "bn": "সারার কাছে ২৪টি স্টিকার আছে। সে তার বন্ধুকে ৮টি দেয়। তার কাছে আর কতটি স্টিকার বাকি আছে?"
-    },
-    {
-        "en": "7 × 8 how much?",
-        "bn": "৭ × ৮ কত?"
-    },
-    {
-        "en": "How many parts are left after eating 2 pizza out of 8 pizzas?",
-        "bn": "৮টি পিৎজার মধ্যে ২টি পিৎজা খেলে কত অংশ অবশিষ্ট থাকে?"
-    },
-    {
-        "en": "What is the area of a rectangle with 6 units long and 4 units wide?",
-        "bn": "৬ ইউনিট লম্বা এবং ৪ ইউনিট প্রস্থ বিশিষ্ট একটি আয়তক্ষেত্রের ক্ষেত্রফল কত?"
-    },
-    {
-        "en": "What is the volume of a cube with 3 sides?",
-        "bn": "৩টি বাহু বিশিষ্ট একটি ঘনকের আয়তন কত?"
-    },
-    {
-        "en": " If the pattern is 5, 8, 11, 14, then what is the rule?",
-        "bn": "যদি প্যাটার্নটি ৫, ৮, ১১, ১৪ হয়, তাহলে নিয়মটি কী?"
-    },
-    {
-        "en": "A number that has no number of its own?",
-        "bn": "এমন একটি সংখ্যা যার নিজস্ব কোন সংখ্যা নেই?"
-    },
-    {
-        "en": "Name the only even prime number?",
-        "bn": "একমাত্র জোড় মৌলিক সংখ্যার নাম বল?"
-    },
-    {
-        "en": "What is the circumference of the circle called?",
-        "bn": "বৃত্তের পরিধিকে কী বলা হয়?"
-    },
-    {
-        "en": "What is the actual net number after 7?",
-        "bn": "7 এর পর প্রকৃত নেট সংখ্যা কত?"
-    },
-    {
-        "en": "What is equal if you divide 53 by four?",
-        "bn": "53 কে চার দিয়ে ভাগ করলে সমান কত?"
-    },
-    {
-        "en": "What is pi, a rational or irrational number?",
-        "bn": "পাই কী, একটি মূলদ বা অমূলদ সংখ্যা?"
-    },
-    {
-        "en": "What is the most popular lucky number between 1-9?",
-        "bn": "1-9 এর মধ্যে সবচেয়ে জনপ্রিয় ভাগ্যবান সংখ্যা কোনটি?"
-    },
-    {
-        "en": "How many seconds are there in a day?",
-        "bn": "একদিনে কত সেকেন্ড থাকে?"
-    },
-    {
-        "en": "9*N equals 108. N what?",
-        "bn": "9*N সমান 108. N কী?"
-    },
-    {
-        "en": "A picture that can be seen in three dimensions?",
-        "bn": "এমন একটি ছবি যা ত্রিমাত্রিকভাবেও দেখা যায়?"
-    },
-    {
-        "en": "What comes before the quadrillion?",
-        "bn": "কোয়াড্রিলিয়নের আগে কী আসে?"
-    },
-    {
-        "en": "Which number is considered as 'magical number'?",
-        "bn": "কোন সংখ্যাটিকে 'ম্যাজিকাল সংখ্যা' হিসেবে বিবেচনা করা হয়?"
-    },
-    {
-        "en": "What day is Pi Day?",
-        "bn": "পাই দিবস কোন দিন?"
-    },
-    {
-        "en": "'=' Who discovered the equal of the sign?",
-        "bn": " '=' চিহ্নের সমান কে আবিষ্কার করেন?"
-    },
-    {
-        "en": "The initial name of zero?",
-        "bn": "শূন্যের প্রাথমিক নাম?"
-    },
-    {
-        "en": "Who were the first people to use negative numbers?",
-        "bn": "নেতিবাচক সংখ্যা ব্যবহার করা প্রথম ব্যক্তি কারা?"
-    },
-    {
-        "en": "How many lines of symmetry does a rhombus have?", 
-        "bn": "রম্বসের প্রতিসাম্য রেখার সংখ্যা কয়টি?"
-    },
-    {
-        "en": "An item is sold at a loss of 20%. What is the ratio of the purchase price to the selling price?", 
-        "bn": "একটি দ্রব্য ২০% ক্ষতিতে বিক্রয় করা হল, ক্রয়মল্য ও বিক্রয়মল্যের অনুপাত কোনটি?"
-    },
-    {
-        "en": "If the square difference of two consecutive numbers is 81, what is the largest number?", 
-        "bn": "পরপর দুটি সংখ্যার বর্গের পার্থক্য 81 হলে, বৃহত্তম সংখ্যাটি কত ?"
-    },
-    {
-        "en": "Dividing which largest number between 200 and 300 by 6, 8 and 9 will leave 5 in each case?", 
-        "bn": "200 এবং 300 এর মধ্যে কোন বৃহত্তম সংখ্যাকে 6, 8 ও 9 দ্বারা ভাগ করলে প্রতিক্ষেত্রে 5 অবশিষ্ট থাকবে ?"
-    },
-    {
-        "en": "Subtracting any smallest number from 3000 will divisible by 7,11 and 13?", 
-        "bn": "3000 থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে বিয়োগফল 7,11 ও 13 দ্বারা বিভাজ্য হবে ?"
-    },
-    {
-        "en": "One person travels 61 km in 9 hours. Part of this itinerary he crossed on foot at 4 km/h and the rest on a bicycle at 9 km/h. How far did he walk?", 
-        "bn": "এক ব্যক্তি 61 কিমি পথ 9 ঘণ্টায় অতিক্রম করে। এই যাত্রাপথের কিছু অংশ তিনি পদব্রজে 4 কিমি/ঘণ্টা বেগে এবং বাকি অংশ 9 কিমি/ঘণ্টা বেগে সাইকেলে অতিক্রম করেন। তিনি পদব্রজে কতটা দূরত্ব অতিক্রম করেছিলেন ?"
-    },
-    {
-        "en": "Two numbers are 20% and 50% higher than a third number respectively.  What is the percentage of the first number and the second number?", 
-        "bn": "দুটি সংখ্যা তৃতীয় একটি সংখ্যার চেয়ে যথাক্রমে 20% এবং 50% বেশী।  প্রথম সংখ্যাটি দ্বিতীয় সংখ্যার শতকরা কত ?"
-    },
-    {
-        "en": "The ratio of milk to water in a mixture is 3:2; If the mixture contains more than 3 liters of milk than water, what is the amount of milk?", 
-        "bn": "একটি মিশ্রণে দুধ ও জলের অনুপাত 3:2; যদি মিশ্রণে জল অপেক্ষা দুধ 3 লিটার বেশী থাকে, তবে দুধের পরিমাণ কত ?"
-    },
-    {
-        "en": "12% profit if the selling price of a product is Rs.616.  If you sell that product for 462 rupees, how much money will be lost?", 
-        "bn": "কোন দ্রব্যের বিক্রয়মূল্য 616 টাকা হলে 12% লাভ হয়।  ওই দ্রব্যটি 462 টাকায় বিক্রয় করলে কত টাকা ক্ষতি হবে ?"
-    },
-    {
-        "en": "In any exam 52% of candidates fail in English, 46% fail in math.  If the drop rate in both subjects is 21%, how many percent passed in both subjects?", 
-        "bn": "কোন পরীক্ষায় পরীক্ষার্থীর 52% ইংরেজিতে ফেল করে, 46% অঙ্কে ফেল করে।  যদি উভয় বিষয়ে ফেলের হার 21% হয়, তবে শতকরা কতজন উভয় বিষয়ে পাশ করেছিল ?"
-    },
-    {
-        "en": "There are as many trees per row as there are in a garden.  If the total number of trees in the garden is 5776, how many rows are there?", 
-        "bn": "একটি বাগানে যতগুলি সারি আছে প্রতি সারিতে ততগুলি গাছ আছে।  বাগানে মোট গাছের সংখ্যা 5776 হলে, কতগুলি সারি আছে ?"
-    },
-    {
-        "en": "The price of a kite and latai together is 1 taka 10 paisa, if the price of latai is 1 taka more than a kite, how much is the price of the kite?", 
-        "bn": "একটি ঘুড়ি ও লাটাইয়ের দাম একসাথে 1 টাকা 10 পয়সা, লাটাইয়ের দাম ঘুড়ি থেকে 1 টাকা বেশী হলে, ঘুড়ির দাম কত ?"
-    },
-    {
-        "en": "Ram, Yadu and Ali went into a business with Rs 800, Rs 600 and Rs 1000 respectively.  What is the dividend if the total profit is 480 rupees?", 
-        "bn": "রাম, যদু ও আলি যথাক্রমে 800 টাকা, 600 টাকা ও 1000 টাকা দিয়ে একটি ব্যবসায় নামে।  মোট 480 টাকা লাভ হলে যদুর লভ্যাংশ কত ?"
-    },
-    {
-        "en": "The ratio of monthly salary of A and B is 3:5, if everyone's salary increases to Rs 200 the ratio is 13:21, how much was A?", 
-        "bn": "A ও B এর মাসিক বেতনের অনুপাত 3:5, প্রত্যেকের বেতন 200 টাকা করে বাড়লে অনুপাত হয় 13:21, A এর কত ছিল ?"
-    },
-    {
-        "en": "In how many years will a rupee double to 18.75% annual simple interest?", 
-        "bn": "কত বছরে কোনও টাকা 18.75% বার্ষিক সরল সুদে দ্বিগুণ হবে ?"
-    },
-    {
-        "en": "Two types of sugar are mixed in the ratio of 1:4 per quintal of Rs 136 and Rs 126 per quintal. What is the price per quintal of mixed sugar?", 
-        "bn": "প্রতি কুইন্টাল 136 টাকা ও প্রতি কুইন্টাল 126 টাকা দরের দুপ্রকার চিনি 1:4 অনুপাতে মেশানো হয়। মিশ্রিত চিনির প্রতি কুইন্টালের দাম কত"
-    },
-    {
-        "en": " If the sum and subtraction of two numbers are 28 and 16 respectively, what is their product?", 
-        "bn": "দুটি সংখ্যার যোগফল ও বিয়োগফল যথাক্রমে 28 ও 16 হলে, তাদের গুণফল কত ?"
-    },
-    {
-        "en": "The sides of a triangle have a ratio of 2:3:4 and a range of 81 meters.  What is the length of the largest arm?", 
-        "bn": "একটি ত্রিভুজের বাহুগুলির অনুপাত 2:3:4 ও পরিসীমা 81 মিটার।  বৃহত্তম বাহুটির দৈর্ঘ্য কত ?"
-    },
-    {
-        "en": "What will be the percentage of profit by buying 11 apples at the rate of 10 rupees, selling 10 apples at the rate of 11 rupees?", 
-        "bn": "10 টাকা দরে 11টি করে আপেল কিনে, 11 টাকা দরে 10টি আপেল বিক্রি করায় লাভের হার শতকরা কত হবে ?"
-    },
-    {
-        "en": "A person makes 10% profit by selling something.  What will be the profit rate if he sells it at double the price?", 
-        "bn": "এক ব্যক্তি কোনও জিনিস বিক্রয় করে 10% লাভ করেন।  যদি তিনি ওটিকে দ্বিগুণ দামে বিক্রয় করেন তাহলে লাভের হার কত হবে ?"
-    },
-    {
-        "en": "A boat takes 10 hours in favor and 20 hours in the opposite direction to travel a certain distance.  If the speed of the boat in still water is 9 km per hour, what was the distance of the place?", 
-        "bn": "একটি নৌকার নির্দিষ্ট দূরত্ব যেতে অনুকূলে 10 ঘণ্টা এবং প্রতিকূলে 20 ঘণ্টা করে সময় লাগে।  স্থির জলে নৌকার গতিবেগ ঘণ্টায় 9 কিলোমিটার হলে, স্থানটির দূরত্ব কত ছিল ?"
-    },
-    {
-        "en": "In the annual examination A takes first place with 70% marks and B gets 10% less than the marks obtained by A, if the marks obtained by the second place holder B is 630, how many marks in total were the tests conducted?", 
-        "bn": "বার্ষিক পরীক্ষায় A 70% নম্বর পেয়ে প্রথম স্থান অধিকার করে এবং B পায় A এর প্রাপ্ত নম্বর অপেক্ষা 10% কম, দ্বিতীয় স্থানাধিকারী B এর প্রাপ্ত নম্বর 630 হলে, মোট কত নম্বরের পরীক্ষা হয়েছিল ?"
-    },
-    {
-        "en": "Sunday 1st January 1995.  So how many Sundays were there in 1995?", 
-        "bn": "1995 সালের 1লা জানুয়ারি রবিবার।  তাহলে 1995 সালে কটি রবিবার ছিল ?"
-    },
-    {
-        "en": "Four years ago the average age of father, son was 27.5 years.  Currently the age ratio of son and father is 5:16, now how old is the son?", 
-        "bn": "চার বছর পূর্বে পিতা, পুত্রের বয়সের গড় ছিল 27.5 বছর।  বর্তমানে পুত্র এবং পিতার বয়সের অনুপাত 5:16, এখন পুত্রের বয়স কত ?"
-    },
-    {
-        "en": "The ratio of three numbers is 3:4:6 and their l.Sa.Gu. 180, what is the smaller number?", 
-        "bn": "তিনটি সংখ্যার অনুপাত 3:4:6 এবং তাদের ল.সা.গু. 180, ছোট সংখ্যাটি কত ?"
-    },
-    {
-        "en": "12 people can do any work in 8 days.  3 more people joined them 3 days after they started working.  How long will the rest of the work be completed?", 
-        "bn": "12 জন ব্যক্তি 8 দিনে কোনও কাজ করতে পারেন।  তারা কাজ শুরু করার 3 দিন পরে আরও 3 জন তাদের সঙ্গে যোগ দিলেন।  কতদিনে বাকি কাজ শেষ হবে ?"
-    },
-    {
-        "en": "The purchase price of 18 objects is equal to the selling price of 15 objects.  What is the percentage of profit?", 
-        "bn": "18টি বস্তুর ক্রয়মূল্য 15টি বস্তুর বিক্রয়মূল্যের সমান।  লাভের শতকরা হার কত ?"
-    },
-    {
-        "en": "A person named Sujan can make 500 lamps in 28 hours. How many more lamps will be made if you work more than 14 hours?", 
-        "bn": "28 ঘণ্টায় সুজন নামের এক ব্যক্তি 500 টি প্রদীপ তৈরি করতে পারে। আরও 14 ঘণ্টা বেশী কাজ করলে কতগুলি বেশী প্রদীপ তৈরি হবে?"
-    },
-    {
-        "en": "Selling a headphone for Rs 270 causes a 10% loss. What is the purchase price of the headphone?", 
-        "bn": "একটি হেডফোন 270 টাকায় বিক্রি করলে 10% ক্ষতি হয়। হেডফোনটির ক্রয় মূল্য কত?"
-    },
-    {
-        "en": "Sahib, Sujan and Gaurang started a joint business with a capital of Rs 5000, Rs 5500 and Rs 6000 respectively. If there is a profit of 33000 rupees at the end of the year, how much money will Gauranga get?", 
-        "bn": "সাহেব, সুজন ও গৌরাঙ্গ যথাক্রমে 5000 টাকা, 5500 টাকা ও 6000 টাকা মূলধন দিয়ে একটি যৌথ ব্যবসা শুরু করল। যদি বছরের শেষে 33000 টাকা লাভ হয়, তবে গৌরাঙ্গ কত টাকা পাবে?"
-    },
-    {
-        "en": "How long will the bus which has a speed of 25 km per hour take to go 600 km?", 
-        "bn": "যে বাসের গতিবেগ ঘণ্টায় 25 কিলোমিটার, সেই বাস 600 কিলোমিটার যেতে কত সময় নেবে?"
-    },
-    {
-        "en": "Selling 12 lozenges for one rupee causes a loss of 4%. How many sales for the same lozenges will make 44% profit?", 
-        "bn": "এক টাকায় 12 টি লজেন্স বিক্রয় করলে 4% ক্ষতি হয়। একই লজেন্স টাকায় কটি বিক্রয় করলে 44% লাভ হবে?"
-    },
-    {
-        "en": "A person sells a laptop to his friend at a loss of 10%. Bandhu sells the laptop for Rs 54000 at a profit of 20%. But what was the purchase price of the car first?", 
-        "bn": "এক ব্যক্তি একটি ল্যাপটপ তার বন্ধুকে 10% ক্ষতিতে বিক্রয় করে। বন্ধু ল্যাপটপটি 20% লাভে 54000 টাকায় বিক্রয় করে। তবে প্রথমে গাড়িটির ক্রয়মূল্য কত ছিল?"
-    },
-    {
-        "en": "A trader offers two separate discounts of 5% and 10% respectively on the fixed price. But what is the exact or single discount amount?", 
-        "bn": "এক ব্যবসায়ী ধার্যমূল্যের ওপর যথাক্রমে 5% ও 10% দুটি পৃথক ছাড় দেয়। তবে তার সঠিক বা একক ছাড়ের পরিমাণ কত?"
-    },
-    {
-        "en": "Sahib and Sujan can complete a work in 12 days and Sahib, Sujan and Gauranga together in 8 days. But how long will Gauranga do the work alone?", 
-        "bn": "সাহেব ও সুজন একটি কাজ 12 দিনে এবং সাহেব, সুজন ও গৌরাঙ্গ একত্রে ওই কাজটি 8 দিনে শেষ করতে পারে। তবে গৌরাঙ্গ একা কাজটি কতদিনে করবে?"
-    },
-    {
-        "en": "3 males or 5 females can complete a task in 43 days. How long can 5 men and 6 women complete a similar task?", 
-        "bn": "3 জন পুরুষ বা 5 জন স্ত্রীলোক একটি কাজ 43 দিনে শেষ করতে পারে। অনুরূপ একটি কাজ কাজ 5 জন পুরুষ এবং 6 স্ত্রীলোক কতদিনে শেষ করতে পারবে?"
-    },
-    {
-        "en": "Shyam and Yadu do a task together as long as Ram alone can do it. If Ram and Shyam do a work together in 15 days and Yadu alone can do that work in 30 days.  But how long will Ram alone finish the work?", 
-        "bn": "শ্যাম ও যদু একত্রে একটি কাজ যতদিনে করে রাম একা সেই কাজটি ততদিনে করতে পারে। যদি রাম এবং শ্যাম একত্রে একটি কাজ 15 দিনে করে এবং যদু একা সেই কাজটি 30 দিনে করতে পারে।  তবে রাম একা কাজটি কতদিনে শেষ করবে?"
-    },
-    {
-        "en": "A tube, with a capacity of 9 times that of B tube. A chowbacha A tube can fill with water in 30 minutes.  How long will it take to fill the chowbacha with two tubes together?", 
-        "bn": "A নল, B নলের 9 গুণ ক্ষমতাসম্পন্ন। একটি চৌবাচ্চা A নল 30 মিনিটে জলপূর্ণ করতে পারে।  একত্রে পো দুটি নল দ্বারা চৌবাচ্চাটি জলপূর্ণ করতে কত সময় লাগবে?"
-    },
-    {
-        "en": "If a cyclist goes at a speed of 4 kilometers per hour it is 5 minutes late to reach the destination and if it goes at a speed of 6 kilometers it reaches the destination 5 minutes before. What is the distance to the destination?", 
-        "bn": "একজন সাইকেল আরোহী ঘণ্টায় 4 কিলোমিটার গতিতে গেলে গন্তব্যস্থলে পৌঁছতে 5 মিনিট দেরী হয় এবং 6 কিলোমিটার গতিতে গেলে 5 মিনিট আগে গন্তব্যস্থলে পৌঁছায়। গন্তব্য স্থলের দূরত্ব ক"
-    },
-    {
-        "en": "Two people start traveling from two places towards each other at the same time. They meet each other 9 and 16 hours after the start of the journey respectively. But if the speed of the second person is 27 km per hour, what is the speed of the first person per hour? ", 
-        "bn": "দুজন ব্যক্তি দুটি স্থান থেকে একে অপরের দিকে একই সময় যাত্রা শুরু করে। যাত্রা শুরুর যথাক্রমে 9 ও 16 ঘণ্টা পরে তারা একে অপরের সঙ্গে মিলিত হয়। তবে দ্বিতীয়জনের গতিবেগ ঘণ্টায় 27 কিলোমিটার হলে, প্রথমজনের ঘণ্টায় গতিবেগ কত? "
-    },
-    {
-        "en": "Two trains of the same length coming at different speeds from the same direction cross a post by 5 seconds and 6 seconds respectively. But how long will they cross each other?", 
-        "bn": "একই দিক থেকে ভিন্ন গতিতে আসা একই দৈর্ঘ্যের দুটি ট্রেন একটি পোস্টকে যথাক্রমে 5 সেকেন্ড এবং 6 সেকেন্ড অতিক্রম করে। তবে তারা একে অপরকে কত সময়ে অতিক্রম করবে?"
-    },
-    {
-        "en": "If the current speed is 7 km/h and the favorable speed is 35 km/h, what is the adverse speed? ", 
-        "bn": "স্রোতের গতিবেগ 7 কিলোমিটার /ঘণ্টা এবং অনুকূলের গতিবেগ 35 কিলোমিটার/ঘণ্টা হলে, প্রতিকূলের গতিবেগ কত?"
-    },
-    {
-        "en": "A boat travels a certain distance in favor of the current at 9 hours and returns to the adverse at 27 hours. If the speed of the boat in still water is 12 km/h, what is the distance of the journey?", 
-        "bn": "একটি নৌকা স্রোতের অনুকূলে নির্দিষ্ট দূরত্ব অতিক্রম করে 9 ঘণ্টায় এবং প্রতিকূলে ফিরে আসে 27 ঘণ্টায়। স্থির জলে নৌকার গতি 12 কিলোমিটার/ঘণ্টা হলে, যাত্রাপথের দূরত্ব কত?"
-    },
-    {
-        "en": "What will be the interest-real after 6 years of Rs 500 at 5% simple interest per annum?", 
-        "bn": "বার্ষিক 5% সরল সুদে 500 টাকার 6 বছর পর সুদ-আসল কত হবে?"
-    },
-    {
-        "en": "How many years will interest-real be 4 times the original interest at 12% simple interest per annum?", 
-        "bn": "কোনো আসল বার্ষিক 12% সরল সুদে কত বছরে সুদ-আসল 4 গুণ হবে?"
-    },
-    {
-        "en": "Now a man is three times his son's age. 15 years his age would be twice the age of his son. How old is the son now? ", 
-        "bn": "এখন এক ব্যক্তির বয়স তার পুত্রের বয়সের তিনগুণ। 15 বছর তার বয়স তার পুত্রের বয়সের দ্বিগুণ হবে। পুত্রের এখনকার বয়স কত বছর? "
-    },
-    {
-        "en": "It takes 3 seconds for a wall clock to ring 5 hours, how many seconds will it take for that clock to ring 9 o'clock?", 
-        "bn": "একটি দেওয়াল ঘড়িতে 5 টা ঘণ্টা বাজতে 3 সেকেন্ড সময় লাগে, ওই ঘড়িতে 9 টা বাজতে কত সেকেন্ড সময় লাগবে?"
-    },
-    {
-        "en": "f the length of one side of a rectangular garden is 12 meters and the diagonal is 13 meters, what is the area of the garden", 
-        "bn": "একটি আয়তকার বাগানের একপাশের দৈর্ঘ্য 12 মিটার এবং কর্ণ 13 মিটার হলে, বাগানের ক্ষেত্রফল কত?"
-    },
-    {
-        "en": "f one side of the rectangle increases by 20% and the other side decreases by 10%, what percentage will the area increase or decrease?", 
-        "bn": "আয়তক্ষেত্রের একদিকের বাহু 20% বৃদ্ধি ও অপরদিকের বাহু 10% হ্রাস পেলে, ক্ষেত্রফল কত শতাংশ বৃদ্ধি বা হ্রাস হবে?"
-    },
-    {
-        "en": "f the side of the square is 22 cm, what is the radius of the circle with the same range as the square?", 
-        "bn": "বর্গক্ষেত্রের বাহু 22 সেন্টিমিটার হলে, বর্গক্ষেত্রের পরিসীমার সমান পরিসীমাবিশিষ্ট বৃত্তের ব্যাসার্ধ কত?"
-    },
-    {
-        "en": "he arm length of the A square is equal to the diagonal of the B square. What is the ratio of the area of A and B squares?", 
-        "bn": "A বর্গক্ষেত্রের বাহুর দৈর্ঘ্য B বর্গক্ষেত্রের কর্ণের সমান। A ও B বর্গক্ষেত্রের ক্ষেত্রফলের অনুপাত কত?"
-    },
-    {
-        "en": "If the length, width and height of a cube are 12 meters, 9 meters and 8 meters respectively, what is the length of the diagonal of the cube?", 
-        "bn": "একটি ঘনকের দৈর্ঘ্য, প্রস্থ এবং উচ্চতা যথাক্রমে 12 মিটার, 9 মিটার এবং 8 মিটার হলে, ঘনকের কর্ণের দৈর্ঘ্য কত?"
-    },
-    {
-        "en": "Which is the least number of five digits with which when 9 is added the resulting sum is divisible by both 18 and 24.",
-        "bn": "পাঁচ অঙ্কের কোন ক্ষুদ্রতম সংখ্যার সাথে ৯ যোগ করলে যোগফল ১৮ এবং ২৪ দ্বারা বিভাজ্য হবে। "
-    },
-    {
-        "en": "Subrata writes a letter to Ruponti every day (in successive intervals of 24 hours) from Korea. But  ruponti receives the letters in intervals of 25 hours. What is the number of the letter Ruponti recieves on the 25th day?",
-        "bn": "সুব্রত কোরিয়া থেকে রুপন্তিকে প্রতিদিন (২৪ ঘণ্টা পরপর) একটি চিঠি লেখে। তবে রুপন্তি চিঠিগুলো ২৫ ঘণ্টা পরপর পায়। রুপন্তি ২৫ তম দিনে যে চিঠিটি পায় সেটি সুব্রতর পাঠানো কত নম্বর চিঠি? "
-    },
-    {
-        "en": "Write a number in a paper and hold the paper upside down. If what you get is exacctly same as the number before rotation then that number is called 'Beautiful'. Example: 986 is a beautiful number. Find out the largest 5 digit beautiful number. ",
-        "bn": "কাগজে একটি সংখ্যাকে ইংরেজিতে লিখ। এবার কাগজটিকে উলটো করে ধরো (উপরের দিকটা নিচে নিয়ে আসো)। এরপর যেটা পাওয়া গেল সেটা যদি মূল সংখ্যার সমান হয় তাহলে আমরা এটাকে একটা 'সুন্দর সংখ্যা' বলবো। যেমন 986 একটি সুন্দর সংখ্যা। পাঁচ অংকের সবচেয়ে বড় সুন্দর সংখ্যাটা কত? "
-    },
-    {
-        "en": "When Tanvir climbed the Tajingdong mountain, on his way to the top he saw it was raining 11 times. At Tajindong, on a rainy day, it rains either in the morning or in the afternoon; but it never rains twice in the same day. On his way, Tanvir spent 16 mornings and 13 afternoons without rain. How many days did it take for Tanvir to climb the Tajindong mountain in total?",
-        "bn": "তানভীর তাজিংডং পাহাড়ে উঠার সময় মোট ১১ দিন বৃষ্টি হতে দেখেছে। বৃষ্টির দিন হয় সকালে না হয় বিকালে বৃষ্টি হয়, তবে একই দিনে সকালে ও বিকালে বৃষ্টি হয় না। তানভীর মোট ১৬ টি সকাল এবং ১৩ টি বিকাল বৃষ্টি ছাড়া কাটিয়ে থাকে তাহলে তাজিংডং পাহাড়ে উঠতে তার কতদিন সময় লেগেছে?"
-    },
-    {
-        "en": "Last year Rubai's age was a multiple of 7; this year it's a multiple of 5. After how many years his age will be 20?",
-        "bn": "গত বছর রুবাইয়ের বয়স ৭ এর গুণিতক ছিল আর এবছর তা ৫ এর গুণিতক হয়েছে। আর কত বছর পর রুবাইয়ের বয়স ২০ বছর হবে? "
-    },
-    {
-        "en": "Imagine, you have 256 boxes with different weights each. You want to take out the most weighted 2 boxes among them. You can compare only 2 boxes at a time. What is the least number of times you need to compare among the boxes, to get the required 2 boxes?",
-        "bn": "ধরো, তোমার কাছে ২৫৬ টি বাক্স রয়েছে যেগুলোর প্রত্যেকটির ওজন একে অপরের থেকে ভিন্ন। তুমি বাক্স গুলো থেকে সবচেয়ে বেশি ওজনের ২টি বাক্স বের করতে চাও। তুমি একই সাথে কেবলমাত্র দুইটি বাক্সের মধ্যে তুলনা করতে পারবে। সর্বনিম্ন কতগুলো তুলনার মাধ্যমে তুমি সবচেয়ে বেশি ওজনের দুইটি বাক্স খুঁজে পাবে?"
-    },
-    {
-        "en": "A small country has a very simple language. People there have only two letters and all their words have exactly seven letters. Calculate the maximum number of words people can use in that country.",
-        "bn": "একটি ছোট দেশের খুবই সাধারণ একটি ভাষা রয়েছে। সেখানের মানুষজন শুধুমাত্র দুইটি অক্ষর রয়েছে এবং একটি শব্দে হুবহু ৭টি অক্ষর থাকে। সেই দেশের একজন ব্যাক্তি মোট কতগুলো শব্দ ব্যাবহার করতে পারবে? "
-    },
-    {
-        "en": "How many numbers are there from 1 to 1600 which maintain these conditions: when divided by 5 the remainder is 3 and when divided by 7 the remainder is 2?",
-        "bn": "১ থেকে ১৬০০ পর্যন্ত কতটি সংখ্যা আছে যাদেরকে ৫ দ্বারা ভাগ করলে ৩ ভাগশেষ থাকে এবং ৭ দ্বারা ভাগ করলে ২ ভাগশেষ থাকে?"
-    }
+  {
+    "en": " If the product of two consecutive positive integers is 10712, then how many factors does the smaller integer have?",
+    "bn": "দুইটি ক্রমিক ধনাত্বক পূর্ণসঙ্খ্যার গুণফল ১০৭১২ হলে, ছোট সংখ্যাটির উৎপাদক কয়টি?"
+  },
+  {
+    "en": "Tahmid, Juty and Niloy are playng a fun card game where cards named A-J are of 4 different colors and thus, a total of 40 cards. As per the rules of the game, each person takes 2 cards and if that 2 cards are of the same name, he will get points. First, Tahmid and Niloy take 2 cards each and see that all 4 cards are different. Now, the probability for Juty to get points can be written as m/n, where m and n care co-prime. What is the value of m+n?",
+    "bn": "তাহমিদ, জ্যোতি ও নিলয় একটি মজার কার্ড গেম খেলছে যেখানে A-J পর্যন্ত নামে লেখা। প্রতিটি নামের কার্ড ৪টি ভিন্ন রঙের করে মোট ৪০ টি কার্ড রয়েছে। খেলার নিয়মে প্রত্যেকে ২ টি করে কার্ড নিবে এবং ২ টি কার্ড একই নামের হলে সে পয়েন্ট পাবে। প্রথমে তাহমিদ ও নিলয় ২ টি কোকরে কার্ড নিলো এবং দেখলো ৪টি কার্ডই ভিন্ন ভিন্ন। এখন জ্যোতির পয়েন্ট পাওয়ার সম্ভাবনাকে m/n আকারে লেখা যায়, যেখানে m ও n পরস্পর সহমৌলিক সংখ্যা। m+n এর মান কত?"
+  },
+  {
+    "en": "The sum of three consequent terms of a geomtric series is 24*4/5 and multiplication is 64. If the common ratio is 1/5, then determine the sum to infinity of the series.",
+    "bn": "একটি গুণোত্তর ধারার তিনটি ক্রমিক পদের সমষ্টি ২৪(৪/৫) এবং গুণফল ৬৪। সাধারণ অনুপার ১/৫ হলে ধারাটির অসীমতক সমষ্টি নির্ণয় করো।"
+  },
+  {
+    "en": "1/2 of a property is distributed among 3 brothers; 1/3 of the property is distributed among 2 sisters. Mother receives 3/4 of the rest property. The remaining property has been donated for development of a school, the valuation of which is Taka 70,000.00. What is the valuation of the whole property?",
+    "bn": "একটি সম্পত্তির ১/২ অংশ ৩ ভাইয়ের মাঝে সমান ভাগে ভাগ করা হল। ১/৩ অংশ ২ বোনের মাঝে সমান ভাগে ভাগ করে দেয়া হলো। বাকী অংশের ৩/৪ অংশ মা পেল। অবশিষ্টাংশ একটি স্কুলের উন্নয়নের জন্য দান করা হলো যার মূল্য হলো ৭০,০০০ টাকা। মোট সম্পত্তির মূল্য কত? "
+  },
+  {
+    "en": "In a certain year, January had exactly four Tuesdays and four Saturdays. On what day did January 1 fall that year?",
+    "bn": "কোন এক বছরের জানুয়ারি মাসে চারটি মঙ্গলবার এবং চারটি শনিবার ছিল। ঐ বছরের জানুয়ারির এক তারিখ কি বার ছিল?"
+  },
+  {
+    "en": "One day, you wanted to have som date juice. But for that you have to go to your village. The only method of transportation is to take the bus. One day you went to the village, drank 4 glasses of juice and returned home. Your calculated that your total expense was 132 taka. Another day you along with your friend went to your village and had a total of 10 glasses of juice and came back to your home. That day your total expense was 294 taka. What is the bus fare from your house to you village?",
+    "bn": "একদিন তোমার মনে হলো, তুমি খেজুরের রস খেতে চাও। কিন্তু তা খাওয়ার জন্য তোমাকে গ্রামে যেতে হবে। তোমার বাসা হতে গ্রামে আসা যাওয়ার একমাত্র মাধ্যম হলো বাস। একদিন তুমি বেরইয়ে পড়লে এবং সেখানে ৪ গ্লাস রস খেয়ে বাসায় ফিরে এসে দেখলে তোমার ১৩২ টাকা খরচ হলো। আরেকদিন তুমি তোমার বন্ধুর সাথে গিয়ে দুইজন মিলে ১০ গ্লাস রস খেলে এবং ফিরে এসে দেখলে তোমাদের মোট ২৯৪ টাকা খরচ হয়েছে। তোমার বাসা হতে গ্রামে যাওয়ার বাসভাড়া কত? "
+  },
+  {
+    "en": "A magician gave you some pens on the first day. AFter that every day the magician gave twice as many pens as he gave the precious day. If you have a total of 60 pens on the 4th day, then how many pens did the magician give you on the first day?",
+    "bn": "তোমাকে এক জাদুকর প্রথমদিন কিছু সংখ্যক কলম দিলো। এরপর থেকে জাদুকর প্রতিদিন তোমাকে আগের দিন দেওয়া কলম সংখ্যার দ্বিগুণ সংখ্যক কলম দেয়। তুমি চতুর্থ দিন দেখলে যে তোমার কাছে ৬০ টি কলম আছে, তাহলে প্রথমদিন তোমাকে জাদুকর কতগুলো কলম দিয়েছিলো?"
+  },
+  {
+    "en": "Four corner points of a quadrilateral are P(5, 2), Q(-3, 2), R(4, -1) and S(-2, -1). Determine the area of that portion of quadrilateral PQRS which resides in the second quadrant.",
+    "bn": "একটি চতুর্ভুজের চারটি শীর্ষ বিন্দু হলো P(5, 2), Q(-3, 2), R(4, -1) এবং S(-2, -1) PQRS চতুর্ভুজের যে অংশ দ্বিতীয় চতুর্ভাগে অবস্থান করে তার ক্ষেত্রফল নির্ণয় কর। "
+  },
+  {
+    "en": "A definite amount of water is there in a water tank. There are three pipes connected to that tank: 5% of the definite amount of water can enter into the tank through the 1st pipe, 3% of the definite amount of water can come out from the tank through each of the 2nd and 3rd pipes.",
+    "bn": ""
+  },
+  {
+    "en": "Count the objects: If you have 3 red apples and 2 green apples, how many apples are there?",
+    "bn": "বস্তুগুলো গণনা করো: যদি তোমার কাছে ৩টি লাল আপেল এবং ২টি সবুজ আপেল থাকে, তাহলে কয়টি আপেল আছে?"
+  },
+  {
+    "en": "What will come next? 2, 4, 6, 8, __",
+    "bn": "এরপর কী আসবে? ২, ৪, ৬, ৮, ___"
+  },
+  {
+    "en": "Which one is bigger? 7 or 4?",
+    "bn": "কোনটি বড়? ৭ না ৪?"
+  },
+  {
+    "bn": "১৫ + ৭ কত?",
+    "en": "How much is 15 + 7?"
+  },
+  {
+    "en": " If the clock shows 3:30, how much after 30 minutes?",
+    "bn": " যদি ঘড়িতে ৩:৩০ দেখায়, তাহলে ৩০ মিনিট পর কত বাজে?"
+  },
+  {
+    "en": "Sara has 24 stickers. He gives 8 to his friend. How many stickers are left with him?",
+    "bn": "সারার কাছে ২৪টি স্টিকার আছে। সে তার বন্ধুকে ৮টি দেয়। তার কাছে আর কতটি স্টিকার বাকি আছে?"
+  },
+  {
+    "en": "7 × 8 how much?",
+    "bn": "৭ × ৮ কত?"
+  },
+  {
+    "en": "How many parts are left after eating 2 pizza out of 8 pizzas?",
+    "bn": "৮টি পিৎজার মধ্যে ২টি পিৎজা খেলে কত অংশ অবশিষ্ট থাকে?"
+  },
+  {
+    "en": "What is the area of a rectangle with 6 units long and 4 units wide?",
+    "bn": "৬ ইউনিট লম্বা এবং ৪ ইউনিট প্রস্থ বিশিষ্ট একটি আয়তক্ষেত্রের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "What is the volume of a cube with 3 sides?",
+    "bn": "৩টি বাহু বিশিষ্ট একটি ঘনকের আয়তন কত?"
+  },
+  {
+    "en": " If the pattern is 5, 8, 11, 14, then what is the rule?",
+    "bn": "যদি প্যাটার্নটি ৫, ৮, ১১, ১৪ হয়, তাহলে নিয়মটি কী?"
+  },
+  {
+    "en": "A number that has no number of its own?",
+    "bn": "এমন একটি সংখ্যা যার নিজস্ব কোন সংখ্যা নেই?"
+  },
+  {
+    "en": "Name the only even prime number?",
+    "bn": "একমাত্র জোড় মৌলিক সংখ্যার নাম বল?"
+  },
+  {
+    "en": "What is the circumference of the circle called?",
+    "bn": "বৃত্তের পরিধিকে কী বলা হয়?"
+  },
+  {
+    "en": "What is the actual net number after 7?",
+    "bn": "7 এর পর প্রকৃত নেট সংখ্যা কত?"
+  },
+  {
+    "en": "What is equal if you divide 53 by four?",
+    "bn": "53 কে চার দিয়ে ভাগ করলে সমান কত?"
+  },
+  {
+    "en": "What is pi, a rational or irrational number?",
+    "bn": "পাই কী, একটি মূলদ বা অমূলদ সংখ্যা?"
+  },
+  {
+    "en": "What is the most popular lucky number between 1-9?",
+    "bn": "1-9 এর মধ্যে সবচেয়ে জনপ্রিয় ভাগ্যবান সংখ্যা কোনটি?"
+  },
+  {
+    "en": "How many seconds are there in a day?",
+    "bn": "একদিনে কত সেকেন্ড থাকে?"
+  },
+  {
+    "en": "9*N equals 108. N what?",
+    "bn": "9*N সমান 108. N কী?"
+  },
+  {
+    "en": "A picture that can be seen in three dimensions?",
+    "bn": "এমন একটি ছবি যা ত্রিমাত্রিকভাবেও দেখা যায়?"
+  },
+  {
+    "en": "What comes before the quadrillion?",
+    "bn": "কোয়াড্রিলিয়নের আগে কী আসে?"
+  },
+  {
+    "en": "Which number is considered as 'magical number'?",
+    "bn": "কোন সংখ্যাটিকে 'ম্যাজিকাল সংখ্যা' হিসেবে বিবেচনা করা হয়?"
+  },
+  {
+    "en": "What day is Pi Day?",
+    "bn": "পাই দিবস কোন দিন?"
+  },
+  {
+    "en": "'=' Who discovered the equal of the sign?",
+    "bn": " '=' চিহ্নের সমান কে আবিষ্কার করেন?"
+  },
+  {
+    "en": "The initial name of zero?",
+    "bn": "শূন্যের প্রাথমিক নাম?"
+  },
+  {
+    "en": "Who were the first people to use negative numbers?",
+    "bn": "নেতিবাচক সংখ্যা ব্যবহার করা প্রথম ব্যক্তি কারা?"
+  },
+  {
+    "en": "How many lines of symmetry does a rhombus have?",
+    "bn": "রম্বসের প্রতিসাম্য রেখার সংখ্যা কয়টি?"
+  },
+  {
+    "en": "An item is sold at a loss of 20%. What is the ratio of the purchase price to the selling price?",
+    "bn": "একটি দ্রব্য ২০% ক্ষতিতে বিক্রয় করা হল, ক্রয়মল্য ও বিক্রয়মল্যের অনুপাত কোনটি?"
+  },
+  {
+    "en": "If the square difference of two consecutive numbers is 81, what is the largest number?",
+    "bn": "পরপর দুটি সংখ্যার বর্গের পার্থক্য 81 হলে, বৃহত্তম সংখ্যাটি কত ?"
+  },
+  {
+    "en": "Dividing which largest number between 200 and 300 by 6, 8 and 9 will leave 5 in each case?",
+    "bn": "200 এবং 300 এর মধ্যে কোন বৃহত্তম সংখ্যাকে 6, 8 ও 9 দ্বারা ভাগ করলে প্রতিক্ষেত্রে 5 অবশিষ্ট থাকবে ?"
+  },
+  {
+    "en": "Subtracting any smallest number from 3000 will divisible by 7,11 and 13?",
+    "bn": "3000 থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে বিয়োগফল 7,11 ও 13 দ্বারা বিভাজ্য হবে ?"
+  },
+  {
+    "en": "One person travels 61 km in 9 hours. Part of this itinerary he crossed on foot at 4 km/h and the rest on a bicycle at 9 km/h. How far did he walk?",
+    "bn": "এক ব্যক্তি 61 কিমি পথ 9 ঘণ্টায় অতিক্রম করে। এই যাত্রাপথের কিছু অংশ তিনি পদব্রজে 4 কিমি/ঘণ্টা বেগে এবং বাকি অংশ 9 কিমি/ঘণ্টা বেগে সাইকেলে অতিক্রম করেন। তিনি পদব্রজে কতটা দূরত্ব অতিক্রম করেছিলেন ?"
+  },
+  {
+    "en": "Two numbers are 20% and 50% higher than a third number respectively.  What is the percentage of the first number and the second number?",
+    "bn": "দুটি সংখ্যা তৃতীয় একটি সংখ্যার চেয়ে যথাক্রমে 20% এবং 50% বেশী।  প্রথম সংখ্যাটি দ্বিতীয় সংখ্যার শতকরা কত ?"
+  },
+  {
+    "en": "The ratio of milk to water in a mixture is 3:2; If the mixture contains more than 3 liters of milk than water, what is the amount of milk?",
+    "bn": "একটি মিশ্রণে দুধ ও জলের অনুপাত 3:2; যদি মিশ্রণে জল অপেক্ষা দুধ 3 লিটার বেশী থাকে, তবে দুধের পরিমাণ কত ?"
+  },
+  {
+    "en": "12% profit if the selling price of a product is Rs.616.  If you sell that product for 462 rupees, how much money will be lost?",
+    "bn": "কোন দ্রব্যের বিক্রয়মূল্য 616 টাকা হলে 12% লাভ হয়।  ওই দ্রব্যটি 462 টাকায় বিক্রয় করলে কত টাকা ক্ষতি হবে ?"
+  },
+  {
+    "en": "In any exam 52% of candidates fail in English, 46% fail in math.  If the drop rate in both subjects is 21%, how many percent passed in both subjects?",
+    "bn": "কোন পরীক্ষায় পরীক্ষার্থীর 52% ইংরেজিতে ফেল করে, 46% অঙ্কে ফেল করে।  যদি উভয় বিষয়ে ফেলের হার 21% হয়, তবে শতকরা কতজন উভয় বিষয়ে পাশ করেছিল ?"
+  },
+  {
+    "en": "There are as many trees per row as there are in a garden.  If the total number of trees in the garden is 5776, how many rows are there?",
+    "bn": "একটি বাগানে যতগুলি সারি আছে প্রতি সারিতে ততগুলি গাছ আছে।  বাগানে মোট গাছের সংখ্যা 5776 হলে, কতগুলি সারি আছে ?"
+  },
+  {
+    "en": "The price of a kite and latai together is 1 taka 10 paisa, if the price of latai is 1 taka more than a kite, how much is the price of the kite?",
+    "bn": "একটি ঘুড়ি ও লাটাইয়ের দাম একসাথে 1 টাকা 10 পয়সা, লাটাইয়ের দাম ঘুড়ি থেকে 1 টাকা বেশী হলে, ঘুড়ির দাম কত ?"
+  },
+  {
+    "en": "Ram, Yadu and Ali went into a business with Rs 800, Rs 600 and Rs 1000 respectively.  What is the dividend if the total profit is 480 rupees?",
+    "bn": "রাম, যদু ও আলি যথাক্রমে 800 টাকা, 600 টাকা ও 1000 টাকা দিয়ে একটি ব্যবসায় নামে।  মোট 480 টাকা লাভ হলে যদুর লভ্যাংশ কত ?"
+  },
+  {
+    "en": "The ratio of monthly salary of A and B is 3:5, if everyone's salary increases to Rs 200 the ratio is 13:21, how much was A?",
+    "bn": "A ও B এর মাসিক বেতনের অনুপাত 3:5, প্রত্যেকের বেতন 200 টাকা করে বাড়লে অনুপাত হয় 13:21, A এর কত ছিল ?"
+  },
+  {
+    "en": "In how many years will a rupee double to 18.75% annual simple interest?",
+    "bn": "কত বছরে কোনও টাকা 18.75% বার্ষিক সরল সুদে দ্বিগুণ হবে ?"
+  },
+  {
+    "en": "Two types of sugar are mixed in the ratio of 1:4 per quintal of Rs 136 and Rs 126 per quintal. What is the price per quintal of mixed sugar?",
+    "bn": "প্রতি কুইন্টাল 136 টাকা ও প্রতি কুইন্টাল 126 টাকা দরের দুপ্রকার চিনি 1:4 অনুপাতে মেশানো হয়। মিশ্রিত চিনির প্রতি কুইন্টালের দাম কত"
+  },
+  {
+    "en": " If the sum and subtraction of two numbers are 28 and 16 respectively, what is their product?",
+    "bn": "দুটি সংখ্যার যোগফল ও বিয়োগফল যথাক্রমে 28 ও 16 হলে, তাদের গুণফল কত ?"
+  },
+  {
+    "en": "The sides of a triangle have a ratio of 2:3:4 and a range of 81 meters.  What is the length of the largest arm?",
+    "bn": "একটি ত্রিভুজের বাহুগুলির অনুপাত 2:3:4 ও পরিসীমা 81 মিটার।  বৃহত্তম বাহুটির দৈর্ঘ্য কত ?"
+  },
+  {
+    "en": "What will be the percentage of profit by buying 11 apples at the rate of 10 rupees, selling 10 apples at the rate of 11 rupees?",
+    "bn": "10 টাকা দরে 11টি করে আপেল কিনে, 11 টাকা দরে 10টি আপেল বিক্রি করায় লাভের হার শতকরা কত হবে ?"
+  },
+  {
+    "en": "A person makes 10% profit by selling something.  What will be the profit rate if he sells it at double the price?",
+    "bn": "এক ব্যক্তি কোনও জিনিস বিক্রয় করে 10% লাভ করেন।  যদি তিনি ওটিকে দ্বিগুণ দামে বিক্রয় করেন তাহলে লাভের হার কত হবে ?"
+  },
+  {
+    "en": "A boat takes 10 hours in favor and 20 hours in the opposite direction to travel a certain distance.  If the speed of the boat in still water is 9 km per hour, what was the distance of the place?",
+    "bn": "একটি নৌকার নির্দিষ্ট দূরত্ব যেতে অনুকূলে 10 ঘণ্টা এবং প্রতিকূলে 20 ঘণ্টা করে সময় লাগে।  স্থির জলে নৌকার গতিবেগ ঘণ্টায় 9 কিলোমিটার হলে, স্থানটির দূরত্ব কত ছিল ?"
+  },
+  {
+    "en": "In the annual examination A takes first place with 70% marks and B gets 10% less than the marks obtained by A, if the marks obtained by the second place holder B is 630, how many marks in total were the tests conducted?",
+    "bn": "বার্ষিক পরীক্ষায় A 70% নম্বর পেয়ে প্রথম স্থান অধিকার করে এবং B পায় A এর প্রাপ্ত নম্বর অপেক্ষা 10% কম, দ্বিতীয় স্থানাধিকারী B এর প্রাপ্ত নম্বর 630 হলে, মোট কত নম্বরের পরীক্ষা হয়েছিল ?"
+  },
+  {
+    "en": "Sunday 1st January 1995.  So how many Sundays were there in 1995?",
+    "bn": "1995 সালের 1লা জানুয়ারি রবিবার।  তাহলে 1995 সালে কটি রবিবার ছিল ?"
+  },
+  {
+    "en": "Four years ago the average age of father, son was 27.5 years.  Currently the age ratio of son and father is 5:16, now how old is the son?",
+    "bn": "চার বছর পূর্বে পিতা, পুত্রের বয়সের গড় ছিল 27.5 বছর।  বর্তমানে পুত্র এবং পিতার বয়সের অনুপাত 5:16, এখন পুত্রের বয়স কত ?"
+  },
+  {
+    "en": "The ratio of three numbers is 3:4:6 and their l.Sa.Gu. 180, what is the smaller number?",
+    "bn": "তিনটি সংখ্যার অনুপাত 3:4:6 এবং তাদের ল.সা.গু. 180, ছোট সংখ্যাটি কত ?"
+  },
+  {
+    "en": "12 people can do any work in 8 days.  3 more people joined them 3 days after they started working.  How long will the rest of the work be completed?",
+    "bn": "12 জন ব্যক্তি 8 দিনে কোনও কাজ করতে পারেন।  তারা কাজ শুরু করার 3 দিন পরে আরও 3 জন তাদের সঙ্গে যোগ দিলেন।  কতদিনে বাকি কাজ শেষ হবে ?"
+  },
+  {
+    "en": "The purchase price of 18 objects is equal to the selling price of 15 objects.  What is the percentage of profit?",
+    "bn": "18টি বস্তুর ক্রয়মূল্য 15টি বস্তুর বিক্রয়মূল্যের সমান।  লাভের শতকরা হার কত ?"
+  },
+  {
+    "en": "A person named Sujan can make 500 lamps in 28 hours. How many more lamps will be made if you work more than 14 hours?",
+    "bn": "28 ঘণ্টায় সুজন নামের এক ব্যক্তি 500 টি প্রদীপ তৈরি করতে পারে। আরও 14 ঘণ্টা বেশী কাজ করলে কতগুলি বেশী প্রদীপ তৈরি হবে?"
+  },
+  {
+    "en": "Selling a headphone for Rs 270 causes a 10% loss. What is the purchase price of the headphone?",
+    "bn": "একটি হেডফোন 270 টাকায় বিক্রি করলে 10% ক্ষতি হয়। হেডফোনটির ক্রয় মূল্য কত?"
+  },
+  {
+    "en": "Sahib, Sujan and Gaurang started a joint business with a capital of Rs 5000, Rs 5500 and Rs 6000 respectively. If there is a profit of 33000 rupees at the end of the year, how much money will Gauranga get?",
+    "bn": "সাহেব, সুজন ও গৌরাঙ্গ যথাক্রমে 5000 টাকা, 5500 টাকা ও 6000 টাকা মূলধন দিয়ে একটি যৌথ ব্যবসা শুরু করল। যদি বছরের শেষে 33000 টাকা লাভ হয়, তবে গৌরাঙ্গ কত টাকা পাবে?"
+  },
+  {
+    "en": "How long will the bus which has a speed of 25 km per hour take to go 600 km?",
+    "bn": "যে বাসের গতিবেগ ঘণ্টায় 25 কিলোমিটার, সেই বাস 600 কিলোমিটার যেতে কত সময় নেবে?"
+  },
+  {
+    "en": "Selling 12 lozenges for one rupee causes a loss of 4%. How many sales for the same lozenges will make 44% profit?",
+    "bn": "এক টাকায় 12 টি লজেন্স বিক্রয় করলে 4% ক্ষতি হয়। একই লজেন্স টাকায় কটি বিক্রয় করলে 44% লাভ হবে?"
+  },
+  {
+    "en": "A person sells a laptop to his friend at a loss of 10%. Bandhu sells the laptop for Rs 54000 at a profit of 20%. But what was the purchase price of the car first?",
+    "bn": "এক ব্যক্তি একটি ল্যাপটপ তার বন্ধুকে 10% ক্ষতিতে বিক্রয় করে। বন্ধু ল্যাপটপটি 20% লাভে 54000 টাকায় বিক্রয় করে। তবে প্রথমে গাড়িটির ক্রয়মূল্য কত ছিল?"
+  },
+  {
+    "en": "A trader offers two separate discounts of 5% and 10% respectively on the fixed price. But what is the exact or single discount amount?",
+    "bn": "এক ব্যবসায়ী ধার্যমূল্যের ওপর যথাক্রমে 5% ও 10% দুটি পৃথক ছাড় দেয়। তবে তার সঠিক বা একক ছাড়ের পরিমাণ কত?"
+  },
+  {
+    "en": "Sahib and Sujan can complete a work in 12 days and Sahib, Sujan and Gauranga together in 8 days. But how long will Gauranga do the work alone?",
+    "bn": "সাহেব ও সুজন একটি কাজ 12 দিনে এবং সাহেব, সুজন ও গৌরাঙ্গ একত্রে ওই কাজটি 8 দিনে শেষ করতে পারে। তবে গৌরাঙ্গ একা কাজটি কতদিনে করবে?"
+  },
+  {
+    "en": "3 males or 5 females can complete a task in 43 days. How long can 5 men and 6 women complete a similar task?",
+    "bn": "3 জন পুরুষ বা 5 জন স্ত্রীলোক একটি কাজ 43 দিনে শেষ করতে পারে। অনুরূপ একটি কাজ কাজ 5 জন পুরুষ এবং 6 স্ত্রীলোক কতদিনে শেষ করতে পারবে?"
+  },
+  {
+    "en": "Shyam and Yadu do a task together as long as Ram alone can do it. If Ram and Shyam do a work together in 15 days and Yadu alone can do that work in 30 days.  But how long will Ram alone finish the work?",
+    "bn": "শ্যাম ও যদু একত্রে একটি কাজ যতদিনে করে রাম একা সেই কাজটি ততদিনে করতে পারে। যদি রাম এবং শ্যাম একত্রে একটি কাজ 15 দিনে করে এবং যদু একা সেই কাজটি 30 দিনে করতে পারে।  তবে রাম একা কাজটি কতদিনে শেষ করবে?"
+  },
+  {
+    "en": "A tube, with a capacity of 9 times that of B tube. A chowbacha A tube can fill with water in 30 minutes.  How long will it take to fill the chowbacha with two tubes together?",
+    "bn": "A নল, B নলের 9 গুণ ক্ষমতাসম্পন্ন। একটি চৌবাচ্চা A নল 30 মিনিটে জলপূর্ণ করতে পারে।  একত্রে পো দুটি নল দ্বারা চৌবাচ্চাটি জলপূর্ণ করতে কত সময় লাগবে?"
+  },
+  {
+    "en": "If a cyclist goes at a speed of 4 kilometers per hour it is 5 minutes late to reach the destination and if it goes at a speed of 6 kilometers it reaches the destination 5 minutes before. What is the distance to the destination?",
+    "bn": "একজন সাইকেল আরোহী ঘণ্টায় 4 কিলোমিটার গতিতে গেলে গন্তব্যস্থলে পৌঁছতে 5 মিনিট দেরী হয় এবং 6 কিলোমিটার গতিতে গেলে 5 মিনিট আগে গন্তব্যস্থলে পৌঁছায়। গন্তব্য স্থলের দূরত্ব ক"
+  },
+  {
+    "en": "Two people start traveling from two places towards each other at the same time. They meet each other 9 and 16 hours after the start of the journey respectively. But if the speed of the second person is 27 km per hour, what is the speed of the first person per hour? ",
+    "bn": "দুজন ব্যক্তি দুটি স্থান থেকে একে অপরের দিকে একই সময় যাত্রা শুরু করে। যাত্রা শুরুর যথাক্রমে 9 ও 16 ঘণ্টা পরে তারা একে অপরের সঙ্গে মিলিত হয়। তবে দ্বিতীয়জনের গতিবেগ ঘণ্টায় 27 কিলোমিটার হলে, প্রথমজনের ঘণ্টায় গতিবেগ কত? "
+  },
+  {
+    "en": "Two trains of the same length coming at different speeds from the same direction cross a post by 5 seconds and 6 seconds respectively. But how long will they cross each other?",
+    "bn": "একই দিক থেকে ভিন্ন গতিতে আসা একই দৈর্ঘ্যের দুটি ট্রেন একটি পোস্টকে যথাক্রমে 5 সেকেন্ড এবং 6 সেকেন্ড অতিক্রম করে। তবে তারা একে অপরকে কত সময়ে অতিক্রম করবে?"
+  },
+  {
+    "en": "If the current speed is 7 km/h and the favorable speed is 35 km/h, what is the adverse speed? ",
+    "bn": "স্রোতের গতিবেগ 7 কিলোমিটার /ঘণ্টা এবং অনুকূলের গতিবেগ 35 কিলোমিটার/ঘণ্টা হলে, প্রতিকূলের গতিবেগ কত?"
+  },
+  {
+    "en": "A boat travels a certain distance in favor of the current at 9 hours and returns to the adverse at 27 hours. If the speed of the boat in still water is 12 km/h, what is the distance of the journey?",
+    "bn": "একটি নৌকা স্রোতের অনুকূলে নির্দিষ্ট দূরত্ব অতিক্রম করে 9 ঘণ্টায় এবং প্রতিকূলে ফিরে আসে 27 ঘণ্টায়। স্থির জলে নৌকার গতি 12 কিলোমিটার/ঘণ্টা হলে, যাত্রাপথের দূরত্ব কত?"
+  },
+  {
+    "en": "What will be the interest-real after 6 years of Rs 500 at 5% simple interest per annum?",
+    "bn": "বার্ষিক 5% সরল সুদে 500 টাকার 6 বছর পর সুদ-আসল কত হবে?"
+  },
+  {
+    "en": "How many years will interest-real be 4 times the original interest at 12% simple interest per annum?",
+    "bn": "কোনো আসল বার্ষিক 12% সরল সুদে কত বছরে সুদ-আসল 4 গুণ হবে?"
+  },
+  {
+    "en": "Now a man is three times his son's age. 15 years his age would be twice the age of his son. How old is the son now? ",
+    "bn": "এখন এক ব্যক্তির বয়স তার পুত্রের বয়সের তিনগুণ। 15 বছর তার বয়স তার পুত্রের বয়সের দ্বিগুণ হবে। পুত্রের এখনকার বয়স কত বছর? "
+  },
+  {
+    "en": "It takes 3 seconds for a wall clock to ring 5 hours, how many seconds will it take for that clock to ring 9 o'clock?",
+    "bn": "একটি দেওয়াল ঘড়িতে 5 টা ঘণ্টা বাজতে 3 সেকেন্ড সময় লাগে, ওই ঘড়িতে 9 টা বাজতে কত সেকেন্ড সময় লাগবে?"
+  },
+  {
+    "en": "f the length of one side of a rectangular garden is 12 meters and the diagonal is 13 meters, what is the area of the garden",
+    "bn": "একটি আয়তকার বাগানের একপাশের দৈর্ঘ্য 12 মিটার এবং কর্ণ 13 মিটার হলে, বাগানের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "f one side of the rectangle increases by 20% and the other side decreases by 10%, what percentage will the area increase or decrease?",
+    "bn": "আয়তক্ষেত্রের একদিকের বাহু 20% বৃদ্ধি ও অপরদিকের বাহু 10% হ্রাস পেলে, ক্ষেত্রফল কত শতাংশ বৃদ্ধি বা হ্রাস হবে?"
+  },
+  {
+    "en": "f the side of the square is 22 cm, what is the radius of the circle with the same range as the square?",
+    "bn": "বর্গক্ষেত্রের বাহু 22 সেন্টিমিটার হলে, বর্গক্ষেত্রের পরিসীমার সমান পরিসীমাবিশিষ্ট বৃত্তের ব্যাসার্ধ কত?"
+  },
+  {
+    "en": "he arm length of the A square is equal to the diagonal of the B square. What is the ratio of the area of A and B squares?",
+    "bn": "A বর্গক্ষেত্রের বাহুর দৈর্ঘ্য B বর্গক্ষেত্রের কর্ণের সমান। A ও B বর্গক্ষেত্রের ক্ষেত্রফলের অনুপাত কত?"
+  },
+  {
+    "en": "If the length, width and height of a cube are 12 meters, 9 meters and 8 meters respectively, what is the length of the diagonal of the cube?",
+    "bn": "একটি ঘনকের দৈর্ঘ্য, প্রস্থ এবং উচ্চতা যথাক্রমে 12 মিটার, 9 মিটার এবং 8 মিটার হলে, ঘনকের কর্ণের দৈর্ঘ্য কত?"
+  },
+  {
+    "en": "Which is the least number of five digits with which when 9 is added the resulting sum is divisible by both 18 and 24.",
+    "bn": "পাঁচ অঙ্কের কোন ক্ষুদ্রতম সংখ্যার সাথে ৯ যোগ করলে যোগফল ১৮ এবং ২৪ দ্বারা বিভাজ্য হবে। "
+  },
+  {
+    "en": "Subrata writes a letter to Ruponti every day (in successive intervals of 24 hours) from Korea. But  ruponti receives the letters in intervals of 25 hours. What is the number of the letter Ruponti recieves on the 25th day?",
+    "bn": "সুব্রত কোরিয়া থেকে রুপন্তিকে প্রতিদিন (২৪ ঘণ্টা পরপর) একটি চিঠি লেখে। তবে রুপন্তি চিঠিগুলো ২৫ ঘণ্টা পরপর পায়। রুপন্তি ২৫ তম দিনে যে চিঠিটি পায় সেটি সুব্রতর পাঠানো কত নম্বর চিঠি? "
+  },
+  {
+    "en": "Write a number in a paper and hold the paper upside down. If what you get is exacctly same as the number before rotation then that number is called 'Beautiful'. Example: 986 is a beautiful number. Find out the largest 5 digit beautiful number. ",
+    "bn": "কাগজে একটি সংখ্যাকে ইংরেজিতে লিখ। এবার কাগজটিকে উলটো করে ধরো (উপরের দিকটা নিচে নিয়ে আসো)। এরপর যেটা পাওয়া গেল সেটা যদি মূল সংখ্যার সমান হয় তাহলে আমরা এটাকে একটা 'সুন্দর সংখ্যা' বলবো। যেমন 986 একটি সুন্দর সংখ্যা। পাঁচ অংকের সবচেয়ে বড় সুন্দর সংখ্যাটা কত? "
+  },
+  {
+    "en": "When Tanvir climbed the Tajingdong mountain, on his way to the top he saw it was raining 11 times. At Tajindong, on a rainy day, it rains either in the morning or in the afternoon; but it never rains twice in the same day. On his way, Tanvir spent 16 mornings and 13 afternoons without rain. How many days did it take for Tanvir to climb the Tajindong mountain in total?",
+    "bn": "তানভীর তাজিংডং পাহাড়ে উঠার সময় মোট ১১ দিন বৃষ্টি হতে দেখেছে। বৃষ্টির দিন হয় সকালে না হয় বিকালে বৃষ্টি হয়, তবে একই দিনে সকালে ও বিকালে বৃষ্টি হয় না। তানভীর মোট ১৬ টি সকাল এবং ১৩ টি বিকাল বৃষ্টি ছাড়া কাটিয়ে থাকে তাহলে তাজিংডং পাহাড়ে উঠতে তার কতদিন সময় লেগেছে?"
+  },
+  {
+    "en": "Last year Rubai's age was a multiple of 7; this year it's a multiple of 5. After how many years his age will be 20?",
+    "bn": "গত বছর রুবাইয়ের বয়স ৭ এর গুণিতক ছিল আর এবছর তা ৫ এর গুণিতক হয়েছে। আর কত বছর পর রুবাইয়ের বয়স ২০ বছর হবে? "
+  },
+  {
+    "en": "Imagine, you have 256 boxes with different weights each. You want to take out the most weighted 2 boxes among them. You can compare only 2 boxes at a time. What is the least number of times you need to compare among the boxes, to get the required 2 boxes?",
+    "bn": "ধরো, তোমার কাছে ২৫৬ টি বাক্স রয়েছে যেগুলোর প্রত্যেকটির ওজন একে অপরের থেকে ভিন্ন। তুমি বাক্স গুলো থেকে সবচেয়ে বেশি ওজনের ২টি বাক্স বের করতে চাও। তুমি একই সাথে কেবলমাত্র দুইটি বাক্সের মধ্যে তুলনা করতে পারবে। সর্বনিম্ন কতগুলো তুলনার মাধ্যমে তুমি সবচেয়ে বেশি ওজনের দুইটি বাক্স খুঁজে পাবে?"
+  },
+  {
+    "en": "A small country has a very simple language. People there have only two letters and all their words have exactly seven letters. Calculate the maximum number of words people can use in that country.",
+    "bn": "একটি ছোট দেশের খুবই সাধারণ একটি ভাষা রয়েছে। সেখানের মানুষজন শুধুমাত্র দুইটি অক্ষর রয়েছে এবং একটি শব্দে হুবহু ৭টি অক্ষর থাকে। সেই দেশের একজন ব্যাক্তি মোট কতগুলো শব্দ ব্যাবহার করতে পারবে? "
+  },
+  {
+    "en": "How many numbers are there from 1 to 1600 which maintain these conditions: when divided by 5 the remainder is 3 and when divided by 7 the remainder is 2?",
+    "bn": "১ থেকে ১৬০০ পর্যন্ত কতটি সংখ্যা আছে যাদেরকে ৫ দ্বারা ভাগ করলে ৩ ভাগশেষ থাকে এবং ৭ দ্বারা ভাগ করলে ২ ভাগশেষ থাকে?"
+  },
+  {
+    "en": "The average age of 12 boys is 20 years. The age average drops by 1 when another boy joins here. How old is the new boy?",
+    "bn": "12টি ছেলের গড় বয়স 20 বছর। এখানে আরেকটি ছেলে  যোগদান করলে বয়সের গড় 1 কমে যায়। নতুন ছেলেটির বয়স কত ?"
+  },
+  {
+    "en": "Robi bought 60 products for Rs 35 each. He spent 90 rupees to pack them.  What is the selling price of each product and he can make 20% profit?",
+    "bn": "রবি 60 টি দ্রব্য কিনল প্রতিটি 35 টাকা করে। সে এগুলি প্যাকিং করতে 90 টাকা খরচ করলো।  প্রতিটি দ্রব্যের বিক্রয়মূল্য কত হলে সে 20% লাভ করতে পারবে ?"
+  },
+  {
+    "en": "A 200 meter long train passes a signal post in 12 seconds. What is the speed of the train as kilometers per hour?",
+    "bn": "একটি 200 মিটার দীর্ঘ ট্রেন একটি সিগনাল পোস্ট 12 সেকেন্ডে অতিক্রম করে। কিলোমিটার প্রতি ঘণ্টা হিসেবে ট্রেনটির গতিবেগ কত ?"
+  },
+  {
+    "en": "The ratio of milk to water in a container mixed with milk and water is 7:3, mixing another 6 liters of milk in that container makes the ratio 3:1. How many liters of water in the container?",
+    "bn": "দুধ ও জল মিশ্রিত একটি পাত্রে দুধ ও জলের অনুপাত 7 : 3, ওই পাত্রে আরো 6 লিটার দুধ মেশালে ওই অনুপাত 3 : 1 হয়। পাত্রে জলের পরিমাণ কত লিটার ?"
+  },
+  {
+    "en": "How long will it take a boy to move around a square with a length of 35 meters, with a speed of 9 kilometers per hour.",
+    "bn": "35 মিটার দৈর্ঘ্যবিশিষ্ট একটি বর্গক্ষেত্রের চারিদিকে ঘুরে আসতে একটি বালকের কত সময় লাগবে, যার গতিবেগ ঘণ্টায় 9 কিলোমিটার।"
+  },
+  {
+    "en": "The area of a rectangular field is 900 square meters, increasing the length of the field by 15 meters increases the area by 150 square meters. Find the length of the field.",
+    "bn": "একটি আয়তকার ক্ষেত্রের ক্ষেত্রফল 900 বর্গমিটার, ক্ষেত্রের দৈর্ঘ্য 15 মিটার বাড়লে ক্ষেত্রফল 150 বর্গমিটার বাড়ে। ক্ষেত্রটির দৈর্ঘ্য নির্ণয় করো।"
+  },
+  {
+    "en": "The ratio of money, dust and siki in a box is 1 : 2 : 4 . If there is a total of 393 rupees in the box, there is currency - ",
+    "bn": "একটি বাক্সে টাকা, আধুলি ও সিকির অনুপাত 1 : 2 : 4 । বাক্সে মোট 393 টাকা থাকলে মুদ্রা আছে"
+  },
+  {
+    "en": "The sum of the ages of father and son is 86 years.  10 years ago the age of the father was twice the age of the son. How old is the father now?",
+    "bn": "পিতা ও পুত্রের বয়সের সমষ্টি 86 বৎসর।  10 বছর আগে পিতার বয়স পুত্রের বয়সের দ্বিগুণ ছিল। বর্তমানে পিতার বয়স কত ?"
+  },
+  {
+    "en": "A person sells an average of 1500 things in 7 days. Sells an average of 1506 items in the last 6 days.  How many things were sold on the first day?",
+    "bn": "এক ব্যক্তি 7 দিনে গড়ে 1500 টি জিনিস বিক্রয় করে। শেষ 6 দিনে গড়ে 1506 টি জিনিস বিক্রয় করে।  প্রথমদিন কত জিনিস বিক্রয় হয়েছিল ?"
+  },
+  {
+    "en": "A glass bar falls and splits into a ratio of 2:3. Later again the small bar falls and is divided into a ratio of 4:5. Ratio of three volumes - ",
+    "bn": "একটি কাচের দণ্ড পড়ে 2 : 3 অনুপাতে বিভক্ত হয়ে যায়। পরে পুনরায় ছোট দণ্ডটি পড়ে 4 : 5 অনুপাতে ভাগ হয়। তিনটি খণ্ডের অনুপাত -"
+  },
+  {
+    "en": "Buy pure milk worth Rs 12 per liter and mix water in what proportion, sell water mixed milk for Rs 10 per liter will make 30% profit? ",
+    "bn": "প্রতি লিটার 12 টাকা দামের খাঁটি দুধ কিনে কি অনুপাতে জল মিশ্রিত করে, জলমিশ্রিত দুধ প্রতি লিটার 10 টাকায় বিক্রয় করলে 30% লাভ হবে ? "
+  },
+  {
+    "en": "Dividing which smallest number by 6, 8 and 10 will leave 5 in each case but dividing by 7 will match? ",
+    "bn": " কোন ক্ষুদ্রতম সংখ্যাকে 6, 8 ও 10 দ্বারা ভাগ করলে প্রতিক্ষেত্রে 5 অবশিষ্ট থাকবে কিন্তু 7 দ্বারা ভাগ করলে মিলে যাবে ?"
+  },
+  {
+    "en": "If the price of a pair of things is 37.40 rupees with 15% discount, what is the market price of each product? ",
+    "bn": "যদি একজোড়া জিনিসের 15% ছাড় দিয়ে দাম হয় 37.40 টাকা তবে প্রতিটি দ্রব্যের বাজারমূল্য কত ? "
+  },
+  {
+    "en": "Any cube has a volume of 512 cm. How many square cm is the area of its entire surface?",
+    "bn": "কোনো ঘনকের আয়তন 512 সেমি. হলে তার সমগ্র তলের ক্ষেত্রফল কত বর্গসেমি ?"
+  },
+  {
+    "en": "Compound and simple interest difference of fixed amount of money kept at the rate of 8% per annum in 2 years is 20 rupees, what is the actual amount?",
+    "bn": "2 বছরে বার্ষিক 8% হারে রাখা নির্দিষ্ট পরিমাণ টাকার চক্রবৃদ্ধি এবং সরল সুদের পার্থক্য 20 টাকা, আসলের পরিমাণ কত ?"
+  },
+  {
+    "en": "Kamal lost the sale price of 6 boxes by selling 144 boxes of lemons. If the total selling price is Rs 7200, how much is the price of a box?",
+    "bn": "কমল 144 বাক্স লেবু বিক্রি করে 6 টি বাক্সের বিক্রয়মূল্যের ক্ষতি করে। যদি মোট বিক্রয়মূল্য 7200 টাকা হয়, তাহলে একটি বাক্সের বিক্রমূল্য কত টাকা ?"
+  },
+  {
+    "en": "A person sells 320 mangoes equal to the purchase price of 400 mangoes. What is the percentage of profit?",
+    "bn": "এক ব্যক্তি 400টি আমের ক্রয়মুল্যের সমান 320 টি আম বিক্রয় করেন। লাভের শতকরা হার কত ?"
+  },
+  {
+    "en": "25 people earn 810 rupees in 4 days. How much money will 12 people earn in 15 days?",
+    "bn": "25 জন লোক 4 দিনে আয় করে 810 টাকা। 12 জন লোক 15 দিনে কত টাকা আয় করবে ?"
+  },
+  {
+    "en": "The area of a triangle is 1176 sqcm. And if the ratio of its land and height is 3:4, what is the height of that triangle in cm?",
+    "bn": "একটি ত্রিভুজের ক্ষেত্রফল 1176 বর্গসেমি. ও তার ভূমি ও উচ্চতার অনুপাত 3 : 4 হলে, ওই ত্রিভুজের উচ্চতা কত সেমি ?"
+  },
+  {
+    "en": "Will the number change if a number is first increased by 20% and then reduced by 20%?",
+    "bn": "একটি সংখ্যা প্রথমে 20% বাড়িয়ে তারপর 20% কমালে সংখ্যাটি কি পরিবর্তন হবে ?"
+  },
+  {
+    "en": "The arm length of a square is 4 centimeters. What is the area of the road 1 cm wide around the outside of the square?",
+    "bn": "একটি বর্গক্ষেত্রের বাহুর দৈর্ঘ্য 4 সেন্টিমিটার। বর্গক্ষেত্রের বাইরের চারদিকে 1 সেন্টিমিটার চওড়া রাস্তার ক্ষেত্রফল কত ?"
+  },
+  {
+    "en": "If the 2-year interest of a rupee is Rs 300 at 6% simple interest per annum, what will be the same interest and the complex interest of that money at the time? ",
+    "bn": "বার্ষিক 6% সরল সুদে কোনো টাকার 2 বছরের সুদ 300 টাকা হলে, একই সুদ এবং সময়ে ওই টাকার জটিল সুদ কত হবে ? "
+  },
+  {
+    "en": "B joined that business with Rs 24000 a few months after A started the business with Rs 18000 at the beginning of the year. At the end of the year the two receive equal dividends. B How many months later did he join the business?",
+    "bn": "A বছরের শুরুতে 18000 টাকা নিয়ে ব্যবসা শুরু করার কয়েক মাস পরে B 24000 টাকা নিয়ে ওই ব্যবসায় যোগ দেয়। বছরের শেষে দুজনে সমান লভ্যাংশ পায়। B কত মাস পরে ব্যবসায় যোগ দিয়েছিল ?"
+  },
+  {
+    "en": "How much money is simple interest at the rate of 7% in 4 years 70 rupees?",
+    "bn": "কত টাকার 4 বছরে 7% হারে সরল সুদ হয় 70 টাকা ?"
+  },
+  {
+    "en": "18 members of a female cooperative making coconut husks can make 1519 kg of rope in a week.  How many ropes will they make in 12 days?",
+    "bn": "নারকেল ছোবড়ার দড়ি তৈরি করার এক মহিলা সমবায়ের 18 জন সদস্যা এক সপ্তাহে 1519 কেজি দড়ি তৈরি করতে পারেন।  12 দিনে তাঁরা কত দড়ি তৈরি করবেন ?"
+  },
+  {
+    "en": "A job can be done by 8 workers in 18 days. How many days can 12 workers do that work?",
+    "bn": "একটি কাজ 8 শ্রমিক 18 দিনে করতে পারে। ঐ কাজ 12 জন শ্রমিক কত দিনে করতে পারবে ?"
+  },
+  {
+    "en": "What is the simplest value of 0.63 + 0.37?",
+    "bn": "0.63 + 0.37 -র সরলতম মান কত ?"
+  },
+  {
+    "en": " It takes 5 minutes for a person to go a distance of 100 meters. What is its speed per hour?",
+    "bn": "এক ব্যক্তির 100 মিটার দূরত্ব যেতে 5 মিনিট সময় লাগে। তার গতিবেগ ঘণ্টায় কত ?"
+  },
+  {
+    "en": "In any exam 85% of the candidates did in mother tongue, 80% in mathematics and 75% in both subjects. What is the total number of candidates if 45 failed in both subjects?",
+    "bn": "কোন পরীক্ষায় পরীক্ষার্থীদের 85% মাতৃভাষায়, 80% গণিতে এবং 75% উভয় বিষয়ে করেছিল। যদি 45 জন উভয় বিষয়ে ফেল করে থাকে তবে পরীক্ষার্থীদের মোট সংখ্যা কত ?"
+  },
+  {
+    "en": "If the cost of 5 apples is $15, what is the cost of 12 apples?",
+    "bn": "৫টি আপেলের দাম ১৫ টাকা হলে, ১২টি আপেলের দাম কত?"
+  },
+  {
+    "en": "A boat travels 36 km downstream in 3 hours. If the speed of the current is 3 km/h, find the speed of the boat in still water.",
+    "bn": "একটি নৌকা স্রোতের অনুকূলে ৩ ঘণ্টায় ৩৬ কিমি যায়। স্রোতের বেগ ঘণ্টায় ৩ কিমি হলে, স্থির পানিতে নৌকার বেগ কত?"
+  },
+  {
+    "en": "Find the area of a triangle with a base of 10 cm and a height of 8 cm.",
+    "bn": "১০ সেমি ভূমি এবং ৮ সেমি উচ্চতা বিশিষ্ট একটি ত্রিভুজের ক্ষেত্রফল নির্ণয় করো।"
+  },
+  {
+    "en": "What is the circumference of a circle with a radius of 7 cm? (Use π = 22/7)",
+    "bn": "৭ সেমি ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের পরিধি কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "Solve for x: 3x + 5 = 20",
+    "bn": "x এর মান নির্ণয় করো: 3x + 5 = 20"
+  },
+  {
+    "en": "If a + b = 7 and ab = 10, find the value of a² + b².",
+    "bn": "যদি a + b = ৭ এবং ab = ১০ হয়, তবে a² + b² এর মান কত?"
+  },
+  {
+    "en": "A seller buys an item for $500 and sells it for $600. What is the profit percentage?",
+    "bn": "একজন বিক্রেতা ৫০০ টাকায় একটি দ্রব্য কিনে ৬০০ টাকায় বিক্রি করলেন। তার শতকরা কত লাভ হলো?"
+  },
+  {
+    "en": "What is the smallest prime number?",
+    "bn": "ক্ষুদ্রতম মৌলিক সংখ্যা কোনটি?"
+  },
+  { "en": "Convert 3/4 into a percentage.", "bn": "৩/৪ কে শতকরায় প্রকাশ করো।" },
+  {
+    "en": "Find the perimeter of a rectangle if its length is 15 cm and width is 10 cm.",
+    "bn": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ১৫ সেমি এবং প্রস্থ ১০ সেমি হলে এর পরিসীমা কত?"
+  },
+  {
+    "en": "How many degrees are there in a right angle?",
+    "bn": "এক সমকোণ সমান কত ডিগ্রি?"
+  },
+  {
+    "en": "The ratio of two numbers is 3:5. If the sum of the numbers is 80, find the numbers.",
+    "bn": "দুটি সংখ্যার অনুপাত ৩:৫। সংখ্যা দুটির যোগফল ৮০ হলে, সংখ্যাগুলো কী কী?"
+  },
+  { "en": "Simplify: (x + 2)(x - 2).", "bn": "সরল করো: (x + 2)(x - 2)।" },
+  {
+    "en": "Calculate the simple interest on $1,000 for 2 years at an annual rate of 5%.",
+    "bn": "বার্ষিক ৫% হার সুদে ১,০০০ টাকার ২ বছরের সরল সুদ কত?"
+  },
+  {
+    "en": "Find the average (mean) of the numbers: 12, 15, 18, 20, and 25.",
+    "bn": "১২, ১৫, ১৮, ২০ এবং ২৫ সংখ্যাগুলোর গড় নির্ণয় করো।"
+  },
+  {
+    "en": "If 10 workers can complete a task in 5 days, how many days will it take 2 workers to finish the same task?",
+    "bn": "যদি ১০ জন শ্রমিক একটি কাজ ৫ দিনে শেষ করতে পারে, তবে ২ জন শ্রমিকের সেই কাজটি শেষ করতে কত দিন লাগবে?"
+  },
+  {
+    "en": "What is the sum of the interior angles of a quadrilateral?",
+    "bn": "একটি চতুর্ভুজের চারটি অন্তঃস্থ কোণের সমষ্টি কত?"
+  },
+  {
+    "en": "What is the value of x if 2x + 10 = 30?",
+    "bn": "2x + 10 = 30 হলে x এর মান কত?"
+  },
+  {
+    "en": "The sum of three consecutive integers is 45. What is the smallest integer?",
+    "bn": "তিনটি ক্রমিক পূর্ণসংখ্যার যোগফল ৪৫ হলে, ক্ষুদ্রতম সংখ্যাটি কত?"
+  },
+  {
+    "en": "Find the area of a circle with a radius of 14 cm. (Use π = 22/7)",
+    "bn": "১৪ সেমি ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের ক্ষেত্রফল নির্ণয় করো। (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "A train 150 meters long is running at a speed of 54 km/h. How long will it take to cross a pole?",
+    "bn": "১৫০ মিটার দীর্ঘ একটি ট্রেন ঘণ্টায় ৫৪ কিমি বেগে চলছে। একটি খুঁটি অতিক্রম করতে ট্রেনটির কত সময় লাগবে?"
+  },
+  {
+    "en": "If the price of a book increases from $80 to $100, what is the percentage increase?",
+    "bn": "একটি বইয়ের দাম ৮০ টাকা থেকে বেড়ে ১০০ টাকা হলে, দাম বৃদ্ধির শতকরা হার কত?"
+  },
+  {
+    "en": "What is the LCM (Least Common Multiple) of 12, 15, and 20?",
+    "bn": "১২, ১৫ এবং ২০ এর লসাগু কত?"
+  },
+  {
+    "en": "A rectangular field is 50 meters long and 30 meters wide. What is its area?",
+    "bn": "একটি আয়তক্ষেত্রাকার মাঠের দৈর্ঘ্য ৫০ মিটার ও প্রস্থ ৩০ মিটার। মাঠটির ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "The ratio of two numbers is 3:4. If the sum of the numbers is 84, what is the larger number?",
+    "bn": "দুটি সংখ্যার অনুপাত ৩ঃ৪। সংখ্যা দুটির যোগফল ৮৪ হলে, বড় সংখ্যাটি কত?"
+  },
+  {
+    "en": "What is the square root of 1764?",
+    "bn": "১৭৬৪ এর বর্গমূল কত?"
+  },
+  {
+    "en": "A shop offers a 25% discount on a shirt marked at $40. What is the selling price?",
+    "bn": "একটি দোকানে ৪০ ডলার দামের একটি শার্টে ২৫% ছাড় দেওয়া হলো। বিক্রয়মূল্য কত?"
+  },
+  {
+    "en": "Find the value of 'x' if 5x - 12 = 3x + 4.",
+    "bn": "‘x’ এর মান নির্ণয় করো যদি ৫x - ১২ = ৩x + ৪ হয়।"
+  },
+  {
+    "en": "The average of five numbers is 18. If four numbers are 12, 15, 21, and 22, what is the fifth number?",
+    "bn": "পাঁচটি সংখ্যার গড় ১৮। চারটি সংখ্যা ১২, ১৫, ২১ ও ২২ হলে, পঞ্চম সংখ্যাটি কত?"
+  },
+  {
+    "en": "A bicycle is sold for $450 at a profit of 12.5%. What was its cost price?",
+    "bn": "একটি সাইকেল ১২.৫% লাভে ৪৫০ ডলারে বিক্রি হলো। সাইকেলটির ক্রয়মূল্য কত ছিল?"
+  },
+  {
+    "en": "What is the volume of a cube whose side is 7 cm?",
+    "bn": "যে ঘনকের একটি বাহুর দৈর্ঘ্য ৭ সেমি, তার আয়তন কত?"
+  },
+  {
+    "en": "A can do a work in 10 days, and B can do it in 15 days. How many days will they take if they work together?",
+    "bn": "A একটি কাজ ১০ দিনে এবং B ১৫ দিনে করতে পারে। তারা একত্রে কাজ করলে কাজটি কত দিনে শেষ হবে?"
+  },
+  {
+    "en": "Find the simple interest on $2000 at 5% per annum for 3 years.",
+    "bn": "২০০০ ডলার মূলধনের উপর বার্ষিক ৫% হার সুদে ৩ বছরের সরল সুদ কত?"
+  },
+  {
+    "en": "In a right-angled triangle, if the base is 3 cm and the height is 4 cm, what is the length of the hypotenuse?",
+    "bn": "একটি সমকোণী ত্রিভুজের ভূমি ৩ সেমি এবং উচ্চতা ৪ সেমি হলে, এর অতিভুজের দৈর্ঘ্য কত?"
+  },
+  {
+    "en": "A man earns $2500 per month and spends 80% of it. How much does he save?",
+    "bn": "একজন ব্যক্তি মাসে ২৫০০ টাকা আয় করেন এবং তার ৮০% খরচ করেন। তিনি কত টাকা সঞ্চয় করেন?"
+  },
+  {
+    "en": "If 4:x = 10:25, find the value of x.",
+    "bn": "যদি 4:x = 10:25 হয়, তবে x এর মান কত?"
+  },
+  { "en": "What is the square root of 625?", "bn": "৬২৫ এর বর্গমূল কত?" },
+  {
+    "en": "A man walks 5 km towards the north and then 12 km towards the east. How far is he from the starting point?",
+    "bn": "একজন লোক উত্তরে ৫ কিমি হেঁটে পূর্বে ১২ কিমি হাঁটল। সে শুরুর বিন্দু থেকে কত দূরে রয়েছে?"
+  },
+  {
+    "en": "If 5 pens cost $12.50, what is the cost of 8 such pens?",
+    "bn": "যদি ৫টি কলমের দাম ১২.৫০ ডলার হয়, তবে ৮টি একই কলমের দাম কত?"
+  },
+  {
+    "en": "The perimeter of a square is 52 cm. What is the length of its side?",
+    "bn": "একটি বর্গক্ষেত্রের পরিসীমা ৫২ সেমি। এর এক বাহুর দৈর্ঘ্য কত?"
+  },
+  {
+    "en": "Simplify: 2³ + 3² - √16",
+    "bn": "সরলীকরণ করো: ২³ + ৩² - √১৬"
+  },
+  {
+    "en": "Find the area of a triangle with a base of 10 cm and a height of 8 cm.",
+    "bn": "একটি ত্রিভুজের ভূমি ১০ সেমি এবং উচ্চতা ৮ সেমি হলে, তার ক্ষেত্রফল নির্ণয় করো।"
+  },
+  {
+    "en": "What is the Greatest Common Divisor (GCD) of 36, 60, and 84?",
+    "bn": "৩৬, ৬০ এবং ৮৪ এর গসাগু (গরিষ্ঠ সাধারণ গুণনীয়ক) কত?"
+  },
+  {
+    "en": "A number when increased by 20% becomes 240. What is the original number?",
+    "bn": "একটি সংখ্যা ২০% বাড়ালে তা ২৪০ হয়। সংখ্যাটি কত?"
+  },
+  {
+    "en": "If the angles of a triangle are in the ratio 2:3:4, what is the measure of the largest angle?",
+    "bn": "একটি ত্রিভুজের কোণগুলোর অনুপাত ২:৩:৪ হলে, বৃহত্তম কোণের মান কত?"
+  },
+  {
+    "en": "Solve for 'y': (y/3) + 5 = 11",
+    "bn": "'y' এর মান নির্ণয় করো: (y/৩) + ৫ = ১১"
+  },
+  {
+    "en": "The marked price of an article is $120. After a 15% discount, what is the selling price?",
+    "bn": "একটি জিনিসের ধার্য্যমূল্য ১২০ ডলার। ১৫% ছাড় দেওয়ার পর তার বিক্রয়মূল্য কত?"
+  },
+  {
+    "en": "If the perimeter of a square is 40 cm, what is the length of each side?",
+    "bn": "একটি বর্গক্ষেত্রের পরিসীমা ৪০ সেমি হলে, এর প্রতিটি বাহুর দৈর্ঘ্য কত?"
+  },
+  { "en": "What is the value of 15% of 200?", "bn": "২০০ এর ১৫% এর মান কত?" },
+  {
+    "en": "A car travels 120 km in 2 hours. What is its speed in km/h?",
+    "bn": "একটি গাড়ি ২ ঘণ্টায় ১২০ কিমি পথ অতিক্রম করে। গাড়িটির গতিবেগ ঘণ্টায় কত কিমি?"
+  },
+  {
+    "en": "Find the value of x in the equation: 4x - 5 = 11.",
+    "bn": "4x - 5 = 11 সমীকরণটিতে x এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "How many degrees are there in a straight angle?",
+    "bn": "এক সরলকোণে কত ডিগ্রি থাকে?"
+  },
+  {
+    "en": "The price of 3 pens is $45. How much will 10 pens cost?",
+    "bn": "৩টি কলমের দাম ৪৫ টাকা হলে, ১০টি কলমের দাম কত?"
+  },
+  {
+    "en": "What is the area of a triangle with a base of 6 cm and a height of 10 cm?",
+    "bn": "৬ সেমি ভূমি এবং ১০ সেমি উচ্চতা বিশিষ্ট একটি ত্রিভুজের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "Find the LCM of 8 and 12.",
+    "bn": "৮ এবং ১২ এর লসাগু (LCM) নির্ণয় করো।"
+  },
+  {
+    "en": "If x = 3 and y = 4, find the value of x² + y².",
+    "bn": "যদি x = ৩ এবং y = ৪ হয়, তবে x² + y² এর মান কত?"
+  },
+  {
+    "en": "What is the radius of a circle if its diameter is 18 cm?",
+    "bn": "একটি বৃত্তের ব্যাস ১৮ সেমি হলে এর ব্যাসার্ধ কত?"
+  },
+  {
+    "en": "Find the value of: (12 × 15) ÷ (9 × 4)",
+    "bn": "মান নির্ণয় করো: (১২ × ১৫) ÷ (৯ × ৪)"
+  },
+  {
+    "en": "A car travels 240 km in 4 hours. What is its average speed in km/h?",
+    "bn": "একটি গাড়ি ৪ ঘণ্টায় ২৪০ কিমি যায়। গাড়িটির গড় গতি কিমি/ঘণ্টায় কত?"
+  },
+  {
+    "en": "A rectangular tank is 8 m long, 5 m wide, and 2 m deep. How many cubic meters of water can it hold?",
+    "bn": "একটি আয়তাকার ট্যাঙ্কের দৈর্ঘ্য ৮ মিটার, প্রস্থ ৫ মিটার এবং গভীরতা ২ মিটার। এটি কত ঘনমিটার পানি ধারণ করতে পারে?"
+  },
+  {
+    "en": "If 1/4 of a number is 15, what is 3/5 of that number?",
+    "bn": "একটি সংখ্যার ১/৪ অংশ ১৫ হলে, সংখ্যাটির ৩/৫ অংশ কত?"
+  },
+  {
+    "en": "What is the next number in the sequence: 5, 11, 17, 23, ___?",
+    "bn": "ক্রমটির পরবর্তী সংখ্যাটি কী: ৫, ১১, ১৭, ২৩, ___?"
+  },
+  {
+    "en": "A number is first increased by 25% and then decreased by 20%. What is the net percentage change?",
+    "bn": "একটি সংখ্যাকে প্রথমে ২৫% বাড়ানো হলো, তারপর ২০% কমানো হলো। শতকরার নেট পরিবর্তন কত?"
+  },
+  {
+    "en": "Convert 3 hours 45 minutes into minutes.",
+    "bn": "৩ ঘণ্টা ৪৫ মিনিটকে মিনিটে রূপান্তর করো।"
+  },
+  {
+    "en": "The sum of three consecutive even numbers is 78. What is the largest number?",
+    "bn": "তিনটি ক্রমিক জোড় সংখ্যার যোগফল ৭৮। বৃহত্তম সংখ্যাটি কত?"
+  },
+  {
+    "en": "How many tiles, each 25 cm by 20 cm, are needed to cover a floor 5 m by 4 m?",
+    "bn": "৫ মিটার বাই ৪ মিটার মেঝে ঢাকতে ২৫ সেমি বাই ২০ সেমি আকারের কতগুলি টাইলস দরকার?"
+  },
+  {
+    "en": "What is the probability of drawing a red card from a standard deck of 52 playing cards?",
+    "bn": "৫২টি তাসের একটি স্ট্যান্ডার্ড ডেক থেকে একটি লাল রঙের তাস তোলার সম্ভাবনা কত?"
+  },
+  {
+    "en": "Find the average of the first five prime numbers.",
+    "bn": "প্রথম পাঁচটি মৌলিক সংখ্যার গড় নির্ণয় করো।"
+  },
+  {
+    "en": "If a father is 3 times as old as his son and the sum of their ages is 48, how old is the son?",
+    "bn": "পিতার বয়স পুত্রের বয়সের ৩ গুণ এবং তাদের বয়সের সমষ্টি ৪৮ বছর হলে, পুত্রের বয়স কত?"
+  },
+  {
+    "en": "What is the area of a circle whose radius is 7 cm? (Use π = 22/7)",
+    "bn": "৭ সেমি ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের ক্ষেত্রফল কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "A cyclist covers 15 km in 45 minutes. What is his speed in km/h?",
+    "bn": "একজন সাইকেল আরোহী ৪৫ মিনিটে ১৫ কিমি পথ অতিক্রম করেন। তার গতিবেগ ঘণ্টায় কত কিমি?"
+  },
+  {
+    "en": "Convert the ratio 4:5 into a percentage.",
+    "bn": "৪:৫ অনুপাতটিকে শতকরায় প্রকাশ করো।"
+  },
+  {
+    "en": "Find the volume of a rectangular box with length 10 cm, width 5 cm, and height 2 cm.",
+    "bn": "১০ সেমি দৈর্ঘ্য, ৫ সেমি প্রস্থ এবং ২ সেমি উচ্চতা বিশিষ্ট একটি আয়তাকার বাক্সের আয়তন নির্ণয় করো।"
+  },
+  {
+    "en": "If x + 1/x = 3, what is the value of x² + 1/x²?",
+    "bn": "যদি x + 1/x = ৩ হয়, তবে x² + 1/x² এর মান কত?"
+  },
+  {
+    "en": "What is the exterior angle of a regular pentagon?",
+    "bn": "একটি সুষম পঞ্চভুজের বহিঃস্থ কোণের মান কত?"
+  },
+  {
+    "en": "A shopkeeper sells a product for $120 making a 20% profit. What was the cost price?",
+    "bn": "একজন দোকানদার ২০% লাভে একটি পণ্য ১২০ টাকায় বিক্রি করলেন। পণ্যটির ক্রয়মূল্য কত ছিল?"
+  },
+  {
+    "en": "What is the sum of the first 10 even numbers?",
+    "bn": "প্রথম ১০টি জোড় সংখ্যার সমষ্টি কত?"
+  },
+  { "en": "What is the cube root of 216?", "bn": "২১৬ এর ঘনমূল কত?" },
+  {
+    "en": "If a triangle has angles in the ratio 2:3:5, what is the measure of the largest angle?",
+    "bn": "একটি ত্রিভুজের তিনটি কোণের অনুপাত ২:৩:৫ হলে, বৃহত্তম কোণটির মান কত?"
+  },
+  {
+    "en": "A person buys a cycle for $2500 and sells it for $2000. Find the loss percentage.",
+    "bn": "এক ব্যক্তি ২৫০০ টাকায় একটি সাইকেল কিনে ২০০০ টাকায় বিক্রি করলেন। ক্ষতির শতকরা হার কত?"
+  },
+  {
+    "en": "Find the area of a square whose diagonal is 8 cm.",
+    "bn": "৮ সেমি কর্ণ বিশিষ্ট একটি বর্গক্ষেত্রের ক্ষেত্রফল নির্ণয় করো।"
+  },
+  {
+    "en": "The HCF of two numbers is 12 and their LCM is 72. If one number is 24, find the other number.",
+    "bn": "দুটি সংখ্যার গসাগু ১২ এবং লসাগু ৭২। একটি সংখ্যা ২৪ হলে অন্যটি কত?"
+  },
+  {
+    "en": "What is the value of (x + y)² if x = 5 and y = 3?",
+    "bn": "যদি x = ৫ এবং y = ৩ হয়, তবে (x + y)² এর মান কত?"
+  },
+  {
+    "en": "In how many years will $500 double itself at 10% simple interest per annum?",
+    "bn": "বার্ষিক ১০% সরল সুদে কত বছরে ৫০০ টাকা দ্বিগুণ হবে?"
+  },
+  {
+    "en": "Find the surface area of a sphere with a radius of 3 cm. (Take π = 3.14)",
+    "bn": "৩ সেমি ব্যাসার্ধ বিশিষ্ট একটি গোলকের পৃষ্ঠতলের ক্ষেত্রফল নির্ণয় করো। (π = ৩.১৪ ধরো)"
+  },
+  {
+    "en": "What is the value of sin 30° + cos 60°?",
+    "bn": "sin ৩০° + cos ৬০° এর মান কত?"
+  },
+  {
+    "en": "If 15 men can build a wall in 20 days, how many men are needed to build it in 12 days?",
+    "bn": "যদি ১৫ জন লোক একটি দেয়াল ২০ দিনে তৈরি করতে পারে, তবে ১২ দিনে দেয়ালটি তৈরি করতে কতজন লোক লাগবে?"
+  },
+  {
+    "en": "A person sells an article at a 10% profit. If the cost price was $180, what is the selling price?",
+    "bn": "এক ব্যক্তি একটি জিনিস ১০% লাভে বিক্রি করেন। ক্রয়মূল্য ১৮০ ডলার হলে বিক্রয়মূল্য কত?"
+  },
+  {
+    "en": "Calculate the compound interest on $1000 at 10% per annum for 2 years, compounded annually.",
+    "bn": "১০০০ ডলারের উপর বার্ষিক ১০% হারে ২ বছরের চক্রবৃদ্ধি সুদ নির্ণয় করো, সুদ বার্ষিক চক্রবৃদ্ধি হয়।"
+  },
+  {
+    "en": "Solve for x: 3x + 7 = 5x - 1",
+    "bn": "x এর মান নির্ণয় করো: ৩x + ৭ = ৫x - ১"
+  },
+  {
+    "en": "Find the area of a trapezoid with parallel sides of 10 cm and 14 cm, and height of 8 cm.",
+    "bn": "একটি ট্রাপিজিয়ামের সমান্তরাল বাহুদ্বয় ১০ সেমি ও ১৪ সেমি এবং উচ্চতা ৮ সেমি হলে, এর ক্ষেত্রফল নির্ণয় করো।"
+  },
+  {
+    "en": "If the selling price of 15 items is equal to the cost price of 12 items, what is the profit or loss percentage?",
+    "bn": "যদি ১৫টি জিনিসের বিক্রয়মূল্য ১২টি জিনিসের ক্রয়মূল্যের সমান হয়, তাহলে লাভ বা ক্ষতির শতকরা হার কত?"
+  },
+  {
+    "en": "Find the median of the numbers: 12, 8, 15, 20, 11, 9, 14",
+    "bn": "সংখ্যাগুলোর মধ্যক নির্ণয় করো: ১২, ৮, ১৫, ২০, ১১, ৯, ১৪"
+  },
+  {
+    "en": "What is the sum of the interior angles of a hexagon?",
+    "bn": "একটি ষড়ভুজের অন্তঃস্থ কোণগুলোর সমষ্টি কত?"
+  },
+  {
+    "en": "A bag contains 4 red, 5 blue, and 3 green balls. What is the probability of drawing a blue ball?",
+    "bn": "একটি ব্যাগে ৪টি লাল, ৫টি নীল এবং ৩টি সবুজ বল আছে। একটি নীল বল তোলার সম্ভাবনা কত?"
+  },
+  {
+    "en": "A train crosses a 250-meter-long platform in 20 seconds. If the train's length is 150 meters, what is its speed in m/s?",
+    "bn": "একটি ট্রেন ২৫০ মিটার দীর্ঘ প্ল্যাটফর্ম ২০ সেকেন্ডে অতিক্রম করে। ট্রেনটির দৈর্ঘ্য ১৫০ মিটার হলে, এর গতি মি/সেকেন্ডে কত?"
+  },
+  {
+    "en": "Factorize completely: x² - 9",
+    "bn": "সম্পূর্ণরূপে উৎপাদকে বিশ্লেষণ করো: x² - ৯"
+  },
+  {
+    "en": "If the side of a square is doubled, how many times will its area increase?",
+    "bn": "একটি বর্গক্ষেত্রের বাহুর দৈর্ঘ্য দ্বিগুণ করা হলে, এর ক্ষেত্রফল কত গুণ বৃদ্ধি পাবে?"
+  },
+  {
+    "en": "Find the value of x: 2(x - 3) = 14.",
+    "bn": "x এর মান নির্ণয় করো: 2(x - 3) = 14।"
+  },
+  {
+    "en": "What is the complementary angle of 35 degrees?",
+    "bn": "৩৫ ডিগ্রি কোণের পূরক কোণ কত?"
+  },
+  {
+    "en": "A bus covers 150 km in 3 hours. How much distance will it cover in 5 hours at the same speed?",
+    "bn": "একটি বাস ৩ ঘণ্টায় ১৫০ কিমি পথ অতিক্রম করে। একই গতিবেগে ৫ ঘণ্টায় বাসটি কত দূরত্ব অতিক্রম করবে?"
+  },
+  {
+    "en": "Simplify the expression: 5x + 3y - 2x + 4y.",
+    "bn": "সরল করো: 5x + 3y - 2x + 4y।"
+  },
+  {
+    "en": "What is the sum of the first five odd numbers?",
+    "bn": "প্রথম পাঁচটি বিজোড় সংখ্যার সমষ্টি কত?"
+  },
+  {
+    "en": "Find the area of a rhombus if its diagonals are 10 cm and 12 cm.",
+    "bn": "একটি রম্বসের কর্ণদ্বয় ১০ সেমি এবং ১২ সেমি হলে এর ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "If 12% of a number is 60, what is the number?",
+    "bn": "কোনো সংখ্যার ১২% যদি ৬০ হয়, তবে সংখ্যাটি কত?"
+  },
+  {
+    "en": "A cylinder has a radius of 7 cm and a height of 10 cm. Find its volume. (Use π = 22/7)",
+    "bn": "একটি সিলিন্ডারের ব্যাসার্ধ ৭ সেমি এবং উচ্চতা ১০ সেমি। এর আয়তন নির্ণয় করো। (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "What is the median of the data set: 5, 2, 9, 1, 7?",
+    "bn": "৫, ২, ৯, ১, ৭ উপাত্তগুলোর মধ্যক কত?"
+  },
+  {
+    "en": "If the length of a rectangle is 20% more than its width and the perimeter is 44 cm, find the length.",
+    "bn": "একটি আয়তক্ষেত্রের দৈর্ঘ্য যদি তার প্রস্থের চেয়ে ২০% বেশি হয় এবং পরিসীমা ৪৪ সেমি হয়, তবে দৈর্ঘ্য নির্ণয় করো।"
+  },
+  {
+    "en": "Find the simple interest on $1500 at 4% per annum for 5 years.",
+    "bn": "বার্ষিক ৪% হার সুদে ১৫০০ টাকার ৫ বছরের সরল সুদ কত?"
+  },
+  {
+    "en": "What is the slope of the line passing through the points (2, 3) and (4, 7)?",
+    "bn": "(২, ৩) এবং (৪, ৭) বিন্দুগামী রেখার ঢাল কত?"
+  },
+  {
+    "en": "A dealer marks a product 30% above the cost price and then gives a 10% discount. What is the net profit percentage?",
+    "bn": "একজন বিক্রেতা ক্রয়মূল্যের ওপর ৩০% বাড়িয়ে মূল্য নির্ধারণ করলেন এবং তারপর ১০% ছাড় দিলেন। তার মোটের ওপর শতকরা কত লাভ হলো?"
+  },
+  { "en": "What is the value of log₁₀(1000)?", "bn": "log₁₀(1000) এর মান কত?" },
+  {
+    "en": "In a triangle, if one angle is 90° and the other two angles are equal, find the measure of those two angles.",
+    "bn": "একটি ত্রিভুজের একটি কোণ ৯০° এবং অন্য দুটি কোণ সমান হলে, ওই দুটি কোণের মান নির্ণয় করো।"
+  },
+  {
+    "en": "If the volume of a sphere is 36π cubic cm, what is its radius?",
+    "bn": "একটি গোলকের আয়তন ৩৬π ঘন সেমি হলে, এর ব্যাসার্ধ কত?"
+  },
+  {
+    "en": "Find the value of (x - y)² if x² + y² = 25 and xy = 12.",
+    "bn": "x² + y² = ২৫ এবং xy = ১২ হলে, (x - y)² এর মান কত?"
+  },
+  {
+    "en": "A work can be done by 8 people in 15 days. How many more people are needed to finish it in 10 days?",
+    "bn": "একটি কাজ ৮ জন লোক ১৫ দিনে করতে পারে। কাজটি ১০ দিনে শেষ করতে অতিরিক্ত কতজন লোক লাগবে?"
+  },
+  {
+    "en": "What is the area of a sector of a circle with radius 6 cm and central angle 60°?",
+    "bn": "৬ সেমি ব্যাসার্ধ এবং ৬০° কেন্দ্রস্থ কোণ বিশিষ্ট একটি বৃত্তকলার ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "The sum of the ages of a father and his son is 60 years. Six years ago, the father's age was five times the son's age. What is the present age of the son?",
+    "bn": "একজন পিতা ও তার পুত্রের বয়সের সমষ্টি ৬০ বছর। ছয় বছর আগে পিতার বয়স পুত্রের বয়সের পাঁচ গুণ ছিল। পুত্রের বর্তমান বয়স কত?"
+  },
+  {
+    "en": "What is the value of 0.125 expressed as a fraction in its simplest form?",
+    "bn": "০.১২৫ কে সরলতম ভগ্নাংশে প্রকাশ করলে মান কত হবে?"
+  },
+  {
+    "en": "A cylindrical water tank has a radius of 7 meters and a height of 10 meters. What is its volume? (Use π = 22/7)",
+    "bn": "একটি নলাকার পানির ট্যাঙ্কের ব্যাসার্ধ ৭ মিটার এবং উচ্চতা ১০ মিটার। এর আয়তন কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "Simplify: (2⁴ × 3³) ÷ (4² × 3)",
+    "bn": "সরলীকরণ করো: (২⁴ × ৩³) ÷ (৪² × ৩)"
+  },
+  {
+    "en": "If the angles of a quadrilateral are in the ratio 1:2:3:4, what is the measure of the smallest angle?",
+    "bn": "একটি চতুর্ভুজের কোণগুলোর অনুপাত ১:২:৩:৪ হলে, ক্ষুদ্রতম কোণের পরিমাপ কত?"
+  },
+  {
+    "en": "Find the mode of the data set: 4, 6, 5, 4, 7, 8, 4, 9, 5",
+    "bn": "উপাত্তসমূহের প্রচুরক নির্ণয় করো: ৪, ৬, ৫, ৪, ৭, ৮, ৪, ৯, ৫"
+  },
+  {
+    "en": "A merchant marks his goods 25% above cost price and allows a 10% discount. What is his net profit percentage?",
+    "bn": "একজন ব্যবসায়ী তার পণ্যের দাম ক্রয়মূল্যের ২৫% বেশি ধার্য করে এবং ১০% ছাড় দেয়। তার নেট লাভের শতকরা হার কত?"
+  },
+  {
+    "en": "Solve for x: (x - 3)/4 = (x + 2)/5",
+    "bn": "x এর মান নির্ণয় করো: (x - ৩)/৪ = (x + ২)/৫"
+  },
+  {
+    "en": "What is 15% of 240?",
+    "bn": "২৪০ এর ১৫% কত?"
+  },
+  {
+    "en": "In a right-angled triangle, if the lengths of the two legs are 9 cm and 12 cm, what is the length of the hypotenuse?",
+    "bn": "একটি সমকোণী ত্রিভুজের দুইটি লম্ব বাহুর দৈর্ঘ্য ৯ সেমি ও ১২ সেমি হলে, অতিভুজের দৈর্ঘ্য কত?"
+  }
 ]
