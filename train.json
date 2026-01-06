@@ -988,5 +988,709 @@
   {
     "en": "In a right-angled triangle, if the lengths of the two legs are 9 cm and 12 cm, what is the length of the hypotenuse?",
     "bn": "একটি সমকোণী ত্রিভুজের দুইটি লম্ব বাহুর দৈর্ঘ্য ৯ সেমি ও ১২ সেমি হলে, অতিভুজের দৈর্ঘ্য কত?"
+  },
+  {
+    "en": "Find the average of the first 10 prime numbers.",
+    "bn": "প্রথম ১০টি মৌলিক সংখ্যার গড় নির্ণয় করো।"
+  },
+  {
+    "en": "If a square and a circle have the same perimeter, which one has a larger area?",
+    "bn": "যদি একটি বর্গক্ষেত্র এবং একটি বৃত্তের পরিসীমা সমান হয়, তবে কোনটির ক্ষেত্রফল বেশি হবে?"
+  },
+  {
+    "en": "Solve for x: 3(x + 4) = 2x + 15.",
+    "bn": "x এর মান নির্ণয় করো: 3(x + 4) = 2x + 15।"
+  },
+  {
+    "en": "The sum of two numbers is 25 and their difference is 7. Find the numbers.",
+    "bn": "দুটি সংখ্যার যোগফল ২৫ এবং বিয়োগফল ৭। সংখ্যা দুটি কী কী?"
+  },
+  {
+    "en": "What is the probability of getting an even number when throwing a fair dice?",
+    "bn": "একটি ছক্কা নিক্ষেপ করলে জোড় সংখ্যা আসার সম্ভাবনা কত?"
+  },
+  {
+    "en": "Find the length of the diagonal of a rectangle with length 8 cm and width 6 cm.",
+    "bn": "৮ সেমি দৈর্ঘ্য এবং ৬ সেমি প্রস্থ বিশিষ্ট একটি আয়তক্ষেত্রের কর্ণের দৈর্ঘ্য নির্ণয় করো।"
+  },
+  {
+    "en": "If 5^x = 125, what is the value of x?",
+    "bn": "যদি 5^x = ১২৫ হয়, তবে x এর মান কত?"
+  },
+  {
+    "en": "A man buys a shirt for $400 and sells it for $448. What is his profit percentage?",
+    "bn": "একজন ব্যক্তি ৪০০ টাকায় একটি শার্ট কিনে ৪৪৮ টাকায় বিক্রি করলেন। তার লাভের শতকরা হার কত?"
+  },
+  {
+    "en": "What is the interior angle of a regular octagon?",
+    "bn": "একটি সুষম অষ্টভুজের প্রতিটি অন্তঃস্থ কোণের মান কত?"
+  },
+  {
+    "en": "Convert 72 km/h into meters per second (m/s).",
+    "bn": "৭২ কিমি/ঘণ্টাকে মিটার পার সেকেন্ডে (m/s) প্রকাশ করো।"
+  },
+  {
+    "en": "Find the value of x: x/4 + 5 = 12.",
+    "bn": "x এর মান নির্ণয় করো: x/4 + 5 = 12।"
+  },
+  {
+    "en": "The ratio of boys and girls in a class is 3:2. If there are 40 students, how many are girls?",
+    "bn": "একটি শ্রেণিতে ছাত্র ও ছাত্রীর অনুপাত ৩:২। মোট শিক্ষার্থী ৪০ জন হলে, ছাত্রীর সংখ্যা কত?"
+  },
+  {
+    "en": "What is the area of a parallelogram with base 12 cm and height 7 cm?",
+    "bn": "১২ সেমি ভূমি এবং ৭ সেমি উচ্চতা বিশিষ্ট একটি সামান্তরিকের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "If a + b = 5 and a - b = 3, what is the value of a² - b²?",
+    "bn": "যদি a + b = ৫ এবং a - b = ৩ হয়, তবে a² - b² এর মান কত?"
+  },
+  {
+    "en": "A circular garden has a diameter of 14 meters. How much fence is needed to cover it?",
+    "bn": "একটি বৃত্তাকার বাগানের ব্যাস ১৪ মিটার। বাগানটিকে চারপাশ দিয়ে ঘেরতে কতটুকু বেড়া লাগবে?"
+  },
+  {
+    "en": "What is the HCF of 18, 24, and 42?",
+    "bn": "১৮, ২৪ এবং ৪২ এর গসাগু কত?"
+  },
+  {
+    "en": "If a car covers 100 meters in 5 seconds, what is its speed in km/h?",
+    "bn": "একটি গাড়ি ৫ সেকেন্ডে ১০০ মিটার গেলে, এর গতিবেগ ঘণ্টায় কত কিমি?"
+  },
+  {
+    "en": "What is the value of (1/2) + (1/3) + (1/6)?",
+    "bn": "(১/২) + (১/৩) + (১/৬) এর মান কত?"
+  },
+  {
+    "en": "Find the volume of a cone with radius 3 cm and height 7 cm. (Use π = 22/7)",
+    "bn": "৩ সেমি ব্যাসার্ধ এবং ৭ সেমি উচ্চতা বিশিষ্ট একটি কোণকের আয়তন নির্ণয় করো। (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "How many seconds are there in 1 hour 20 minutes?",
+    "bn": "১ ঘণ্টা ২০ মিনিটে মোট কত সেকেন্ড?"
+  },
+  {
+    "en": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+    "bn": "একটি টাকা সরল সুদের হারে ৮ বছরে দ্বিগুণ হয়। বার্ষিক সুদের হার কত?"
+  },
+  {
+    "en": "If 2x + 3y = 12 and 3x + 2y = 13, find the value of x + y.",
+    "bn": "যদি ২x + ৩y = ১২ এবং ৩x + ২y = ১৩ হয়, তবে x + y এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "The base of a triangle is increased by 20% and its height is decreased by 10%. What is the percentage change in its area?",
+    "bn": "একটি ত্রিভুজের ভূমি ২০% বাড়ানো হলো এবং উচ্চতা ১০% কমানো হলো। এর ক্ষেত্রফলের শতকরা পরিবর্তন কত?"
+  },
+  {
+    "en": "Find the value of: 1² + 2² + 3² + 4² + 5²",
+    "bn": "মান নির্ণয় করো: ১² + ২² + ৩² + ৪² + ৫²"
+  },
+  {
+    "en": "A clock shows 3:15. What is the angle between the hour and minute hands?",
+    "bn": "একটি ঘড়িতে ৩:১৫ বাজে। ঘন্টা ও মিনিটের কাঁটার মধ্যকার কোণ কত?"
+  },
+  {
+    "en": "If 12 workers can complete a job in 18 days, how many workers are needed to complete the same job in 12 days?",
+    "bn": "যদি ১২ জন শ্রমিক একটি কাজ ১৮ দিনে শেষ করে, তবে একই কাজ ১২ দিনে শেষ করতে কতজন শ্রমিক লাগবে?"
+  },
+  {
+    "en": "Solve the equation: 2(x - 3) = 3(x + 4)",
+    "bn": "সমীকরণটি সমাধান করো: ২(x - ৩) = ৩(x + ৪)"
+  },
+  {
+    "en": "What is the cube root of 1728?",
+    "bn": "১৭২৮ এর ঘনমূল কত?"
+  },
+  {
+    "en": "A bag contains 8 white balls and 6 black balls. If two balls are drawn at random, what is the probability that both are white?",
+    "bn": "একটি ব্যাগে ৮টি সাদা ও ৬টি কালো বল আছে। দৈবভাবে দুটি বল তোলা হলে উভয়টি সাদা হওয়ার সম্ভাবনা কত?"
+  },
+  {
+    "en": "The circumference of a circle is 44 cm. What is its radius? (Use π = 22/7)",
+    "bn": "একটি বৃত্তের পরিধি ৪৪ সেমি। এর ব্যাসার্ধ কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "If a:b = 2:3 and b:c = 4:5, find a:b:c.",
+    "bn": "যদি a:b = ২:৩ এবং b:c = ৪:৫ হয়, তবে a:b:c নির্ণয় করো।"
+  },
+  {
+    "en": "A man travels 60 km at 30 km/h and another 100 km at 50 km/h. What is his average speed for the entire journey?",
+    "bn": "একজন লোক ৩০ কিমি/ঘণ্টা বেগে ৬০ কিমি এবং ৫০ কিমি/ঘণ্টা বেগে ১০০ কিমি যায়। সম্পূর্ণ যাত্রায় তার গড় গতি কত?"
+  },
+  {
+    "en": "What is the sum of the first 20 natural numbers?",
+    "bn": "প্রথম ২০টি স্বাভাবিক সংখ্যার যোগফল কত?"
+  },
+  {
+    "en": "Factorize: x² - 5x + 6",
+    "bn": "উৎপাদকে বিশ্লেষণ করো: x² - ৫x + ৬"
+  },
+  {
+    "en": "If log₁₀2 = 0.3010, what is the value of log₁₀8?",
+    "bn": "যদি log₁₀2 = ০.৩০১০ হয়, তবে log₁₀8 এর মান কত?"
+  },
+  {
+    "en": "The diagonal of a square is 10√2 cm. What is the area of the square?",
+    "bn": "একটি বর্গক্ষেত্রের কর্ণ ১০√২ সেমি। বর্গক্ষেত্রটির ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "Convert 2.5 hours into seconds.",
+    "bn": "২.৫ ঘণ্টাকে সেকেন্ডে রূপান্তর করো।"
+  },
+  {
+    "en": "What is the mean of the numbers: 7, 9, 11, 13, 15?",
+    "bn": "সংখ্যাগুলোর গড় নির্ণয় করো: ৭, ৯, ১১, ১৩, ১৫"
+  },
+  {
+    "en": "A man bought oranges at 5 for $4 and sold them at 4 for $5. What is his profit percentage?",
+    "bn": "এক ব্যক্তি ৪ ডলারে ৫টি কমলা কিনে ৫ ডলারে ৪টি কমলা বিক্রি করলেন। তার লাভের শতকরা হার কত?"
+  },
+  {
+    "en": "Find the value of sin²30° + cos²30°.",
+    "bn": "sin²30° + cos²30° এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "If a triangle has sides of 6 cm, 8 cm, and 10 cm, what type of triangle is it?",
+    "bn": "একটি ত্রিভুজের বাহুগুলো ৬ সেমি, ৮ সেমি এবং ১০ সেমি হলে এটি কোন ধরনের ত্রিভুজ?"
+  },
+  {
+    "en": "Solve for x: 7x - 4 = 5x + 8.",
+    "bn": "x এর মান নির্ণয় করো: 7x - 4 = 5x + 8।"
+  },
+  {
+    "en": "What is the total surface area of a cube with a side of 4 cm?",
+    "bn": "৪ সেমি বাহু বিশিষ্ট একটি ঘনকের সমগ্র তলের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "A person walks 4 km north and then 3 km east. How far is he from the starting point?",
+    "bn": "এক ব্যক্তি ৪ কিমি উত্তরে এবং তারপর ৩ কিমি পূর্বে হাঁটলেন। শুরুর স্থান থেকে তার দূরত্ব কত?"
+  },
+  {
+    "en": "What is the value of 25% of 60% of 200?",
+    "bn": "২০০ এর ৬০% এর ২৫% এর মান কত?"
+  },
+  {
+    "en": "If x + y = 10 and xy = 21, find the value of x² + y².",
+    "bn": "যদি x + y = ১০ এবং xy = ২১ হয়, তবে x² + y² এর মান কত?"
+  },
+  {
+    "en": "Find the simple interest on $3000 at 6% per annum for 2.5 years.",
+    "bn": "৩০০০ টাকার ওপর বার্ষিক ৬% হার সুদে ২.৫ বছরের সরল সুদ কত?"
+  },
+  {
+    "en": "What is the sum of the interior angles of a pentagon?",
+    "bn": "একটি পঞ্চভুজের অন্তঃস্থ কোণগুলোর সমষ্টি কত?"
+  },
+  {
+    "en": "The ratio of two numbers is 5:7. If their difference is 12, what is the larger number?",
+    "bn": "দুটি সংখ্যার অনুপাত ৫:৭। তাদের পার্থক্য ১২ হলে বৃহত্তম সংখ্যাটি কত?"
+  },
+  {
+    "en": "Find the value of (10² - 8²) / 6.",
+    "bn": "(১০² - ৮²) / ৬ এর মান কত?"
+  },
+  {
+    "en": "A tank can be filled by pipe A in 4 hours and by pipe B in 6 hours. How long will it take if both pipes are open?",
+    "bn": "একটি ট্যাংক A নল দ্বারা ৪ ঘণ্টায় এবং B নল দ্বারা ৬ ঘণ্টায় পূর্ণ হয়। দুটি নল একসাথে খুলে দিলে কত সময় লাগবে?"
+  },
+  {
+    "en": "What is the perimeter of a semicircle with a radius of 7 cm? (Use π = 22/7)",
+    "bn": "৭ সেমি ব্যাসার্ধ বিশিষ্ট একটি অর্ধবৃত্তের পরিসীমা কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "Find the mode of the following data: 4, 7, 4, 8, 9, 4, 10, 7.",
+    "bn": "৪, ৭, ৪, ৮, ৯, ৪, ১০, ৭ উপাত্তগুলোর প্রচুরক নির্ণয় করো।"
+  },
+  {
+    "en": "If 2^x = 64, find the value of x.",
+    "bn": "যদি 2^x = ৬৪ হয়, তবে x এর মান কত?"
+  },
+  {
+    "en": "A train passes a 200m long bridge in 20 seconds. If the train is 100m long, find its speed in m/s.",
+    "bn": "একটি ট্রেন ২০০ মিটার লম্বা একটি সেতু ২০ সেকেন্ডে অতিক্রম করে। ট্রেনের দৈর্ঘ্য ১০০ মিটার হলে এর গতিবেগ কত?"
+  },
+  { "en": "What is the square of 25?", "bn": "২৫ এর বর্গ কত?" },
+  {
+    "en": "In a school, 40% of students are girls. If there are 240 boys, what is the total number of students?",
+    "bn": "একটি স্কুলে ৪০% ছাত্রী। যদি ছাত্র সংখ্যা ২৪০ হয়, তবে মোট শিক্ষার্থী কত?"
+  },
+  {
+    "en": "Find the area of a square whose side is equal to the radius of a circle with area 154 sq cm.",
+    "bn": "একটি বর্গক্ষেত্রের ক্ষেত্রফল বের করো যার বাহু ১৫৪ বর্গ সেমি ক্ষেত্রফল বিশিষ্ট একটি বৃত্তের ব্যাসার্ধের সমান।"
+  },
+  {
+    "en": "If x:y = 2:3 and y:z = 4:5, find x:y:z.",
+    "bn": "যদি x:y = ২:৩ এবং y:z = ৪:৫ হয়, তবে x:y:z কত?"
+  },
+  { "en": "Simplify: √144 + √81 - √25.", "bn": "সরল করো: √১৪৪ + √৮১ - √২৫।" },
+  {
+    "en": "If the length of a rectangle is doubled and the width is halved, how does the area change?",
+    "bn": "যদি একটি আয়তক্ষেত্রের দৈর্ঘ্য দ্বিগুণ এবং প্রস্থ অর্ধেক করা হয়, তবে ক্ষেত্রফলের কী পরিবর্তন হবে?"
+  },
+  {
+    "en": "Find the value of x: 3^(x+1) = 81.",
+    "bn": "x এর মান নির্ণয় করো: 3^(x+1) = 81।"
+  },
+  {
+    "en": "What is the area of a circle if its circumference is 44 cm? (Use π = 22/7)",
+    "bn": "একটি বৃত্তের পরিধি ৪৪ সেমি হলে এর ক্ষেত্রফল কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "A man buys an item for $200 and sells it at a loss of 10%. What is the selling price?",
+    "bn": "এক ব্যক্তি ২০০ টাকায় একটি দ্রব্য কিনে ১০% ক্ষতিতে বিক্রি করলেন। দ্রব্যটির বিক্রয়মূল্য কত?"
+  },
+  {
+    "en": "What is the sum of the first 20 natural numbers?",
+    "bn": "প্রথম ২০টি স্বাভাবিক সংখ্যার সমষ্টি কত?"
+  },
+  {
+    "en": "If 8 men can reap a field in 12 days, in how many days can 6 men reap the same field?",
+    "bn": "যদি ৮ জন লোক একটি মাঠের ফসল ১২ দিনে কাটতে পারে, তবে ৬ জন লোক কত দিনে সেই মাঠের ফসল কাটতে পারবে?"
+  },
+  {
+    "en": "What is the measure of each interior angle of a regular hexagon?",
+    "bn": "একটি সুষম ষড়ভুজের প্রতিটি অন্তঃস্থ কোণের মান কত?"
+  },
+
+  {
+    "en": "Find the value of (a+b)² - (a-b)².",
+    "bn": "(a+b)² - (a-b)² এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "A car travels 240 km at a speed of 60 km/h. How long does the journey take?",
+    "bn": "একটি গাড়ি ঘণ্টায় ৬০ কিমি বেগে ২৪০ কিমি পথ অতিক্রম করে। ভ্রমণে কত সময় লাগবে?"
+  },
+  {
+    "en": "What is the HCF of 36, 48, and 72?",
+    "bn": "৩৬, ৪৮ এবং ৭২ এর গসাগু কত?"
+  },
+  {
+    "en": "If the price of sugar increases by 25%, by what percentage should a family reduce consumption to keep the expenditure same?",
+    "bn": "চিনির দাম ২৫% বৃদ্ধি পেলে, খরচ অপরিবর্তিত রাখতে চিনির ব্যবহার শতকরা কত কমাতে হবে?"
+  },
+  {
+    "en": "Find the third proportional to 4 and 12.",
+    "bn": "৪ এবং ১২ এর তৃতীয় সমানুপাতী নির্ণয় করো।"
+  },
+  {
+    "en": "What is the volume of a sphere with a radius of 21 cm? (Use π = 22/7)",
+    "bn": "২১ সেমি ব্যাসার্ধ বিশিষ্ট একটি গোলকের আয়তন কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+
+  {
+    "en": "Find the value of x in the proportion 5 : 8 = 20 : x.",
+    "bn": "৫ : ৮ = ২০ : x সমানুপাতে x এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "A square has a diagonal of 10√2 cm. What is its perimeter?",
+    "bn": "একটি বর্গক্ষেত্রের কর্ণের দৈর্ঘ্য ১০√২ সেমি। এর পরিসীমা কত?"
+  },
+  {
+    "en": "In a right-angled triangle, if one acute angle is 40°, what is the other acute angle?",
+    "bn": "একটি সমকোণী ত্রিভুজের একটি সূক্ষ্মকোণ ৪০° হলে, অপর সূক্ষ্মকোণটি কত?"
+  },
+  {
+    "en": "What is the probability of picking a queen from a standard deck of 52 cards?",
+    "bn": "৫২ তাসের একটি বান্ডিল থেকে একটি রানি (Queen) পাওয়ার সম্ভাবনা কত?"
+  },
+  {
+    "en": "If x - 1/x = 4, find the value of x² + 1/x².",
+    "bn": "যদি x - 1/x = ৪ হয়, তবে x² + 1/x² এর মান কত?"
+  },
+  {
+    "en": "What is the area of a trapezium with parallel sides of 8 cm and 12 cm, and a height of 5 cm?",
+    "bn": "৮ সেমি ও ১২ সেমি সমান্তরাল বাহু এবং ৫ সেমি উচ্চতা বিশিষ্ট একটি ট্রাপিজিয়ামের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "What is the smallest number that must be added to 1056 to make it exactly divisible by 23?",
+    "bn": "১০৫৬ কে ২৩ দ্বারা নিঃশেষে বিভাজ্য করতে হলে, এর সাথে সবচেয়ে ছোট কোন সংখ্যা যোগ করতে হবে?"
+  },
+  {
+    "en": "If the selling price of 20 articles is equal to the cost price of 25 articles, what is the profit percentage?",
+    "bn": "যদি ২০টি জিনিসের বিক্রয়মূল্য ২৫টি জিনিসের ক্রয়মূল্যের সমান হয়, তাহলে লাভের শতকরা হার কত?"
+  },
+  {
+    "en": "Find the area of an equilateral triangle with side 8 cm.",
+    "bn": "একটি সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য ৮ সেমি হলে, এর ক্ষেত্রফল নির্ণয় করো।"
+  },
+  {
+    "en": "Simplify: (a² - b²) ÷ (a - b)",
+    "bn": "সরলীকরণ করো: (a² - b²) ÷ (a - b)"
+  },
+  {
+    "en": "A sum of money becomes $880 at simple interest in 5 years and $1040 in 7 years. What is the principal amount?",
+    "bn": "একটি টাকা সরল সুদে ৫ বছরে ৮৮০ ডলার এবং ৭ বছরে ১০৪০ ডলার হয়। আসল টাকার পরিমাণ কত?"
+  },
+  {
+    "en": "What is the value of 0.04 ÷ 0.002?",
+    "bn": "০.০৪ ÷ ০.০০২ এর মান কত?"
+  },
+  {
+    "en": "Two numbers are in the ratio 5:7. If their sum is 144, what is the larger number?",
+    "bn": "দুটি সংখ্যার অনুপাত ৫:৭। তাদের যোগফল ১৪৪ হলে, বড় সংখ্যাটি কত?"
+  },
+  {
+    "en": "Find the volume of a sphere with radius 7 cm. (Use π = 22/7)",
+    "bn": "ব্যাসার্ধ ৭ সেমি বিশিষ্ট একটি গোলকের আয়তন নির্ণয় করো। (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "What is the square of 0.05?",
+    "bn": "০.০৫ এর বর্গ কত?"
+  },
+  {
+    "en": "A train running at 72 km/h crosses a pole in 15 seconds. What is the length of the train?",
+    "bn": "একটি ট্রেন ৭২ কিমি/ঘণ্টা বেগে চলতে চলতে একটি খুঁটিকে ১৫ সেকেন্ডে অতিক্রম করে। ট্রেনটির দৈর্ঘ্য কত?"
+  },
+  {
+    "en": "If x% of 250 is 50, what is the value of x?",
+    "bn": "যদি ২৫০ এর x% হয় ৫০, তবে x এর মান কত?"
+  },
+  {
+    "en": "Find the next term in the sequence: 2, 6, 12, 20, 30, ___",
+    "bn": "ক্রমটির পরবর্তী পদটি নির্ণয় করো: ২, ৬, ১২, ২০, ৩০, ___"
+  },
+  {
+    "en": "What is the least common multiple (LCM) of 18, 24, and 36?",
+    "bn": "১৮, ২৪ এবং ৩৬ এর লঘিষ্ঠ সাধারণ গুণিতক (লসাগু) কত?"
+  },
+  {
+    "en": "A rectangular park is 80 m long and 60 m wide. What is the length of the diagonal path across the park?",
+    "bn": "একটি আয়তাকার পার্ক ৮০ মিটার লম্বা এবং ৬০ মিটার চওড়া। পার্কের তির্যক পথের দৈর্ঘ্য কত?"
+  },
+  {
+    "en": "Solve: 3/x = 12/20",
+    "bn": "সমাধান করো: ৩/x = ১২/২০"
+  },
+  {
+    "en": "What is the sum of the angles of a pentagon?",
+    "bn": "একটি পঞ্চভুজের কোণগুলোর সমষ্টি কত?"
+  },
+  {
+    "en": "If 15 men can complete a work in 12 days, how many days will 9 men take to complete the same work?",
+    "bn": "যদি ১৫ জন লোক একটি কাজ ১২ দিনে শেষ করে, তবে ৯ জন লোক একই কাজ কত দিনে শেষ করবে?"
+  },
+  {
+    "en": "Convert 5/8 into percentage.",
+    "bn": "৫/৮ কে শতকরায় প্রকাশ করো।"
+  },
+  {
+    "en": "The average of five numbers is 26. If one number is excluded, the average becomes 25. What is the excluded number?",
+    "bn": "পাঁচটি সংখ্যার গড় ২৬। একটি সংখ্যা বাদ দিলে গড় হয় ২৫। বাদ দেওয়া সংখ্যাটি কত?"
+  },
+  {
+    "en": "What is the value of tan 45°?",
+    "bn": "tan ৪৫° এর মান কত?"
+  },
+  {
+    "en": "If the side of a cube is 6 cm, what is its volume?",
+    "bn": "একটি ঘনকের বাহুর দৈর্ঘ্য ৬ সেমি হলে, এর আয়তন কত?"
+  },
+  {
+    "en": "Find the value of x if 2^(x+3) = 32.",
+    "bn": "2^(x+3) = 32 হলে x এর মান কত?"
+  },
+  {
+    "en": "What is the area of a circle with a diameter of 20 cm? (Use π = 3.14)",
+    "bn": "২০ সেমি ব্যাস বিশিষ্ট একটি বৃত্তের ক্ষেত্রফল কত? (π = ৩.১৪ ব্যবহার করো)"
+  },
+  {
+    "en": "If the angles of a triangle are in the ratio 3:4:5, find the smallest angle.",
+    "bn": "একটি ত্রিভুজের তিনটি কোণের অনুপাত ৩:৪:৫ হলে, ক্ষুদ্রতম কোণটি কত?"
+  },
+  {
+    "en": "A man buys a cycle for $1500 and sells it for $1800. Find his profit percentage.",
+    "bn": "এক ব্যক্তি ১৫০০ টাকায় একটি সাইকেল কিনে ১৮০০ টাকায় বিক্রি করলেন। তার শতকরা লাভের হার কত?"
+  },
+  {
+    "en": "What is the value of (a + b)² - 2ab?",
+    "bn": "(a + b)² - 2ab এর মান কত?"
+  },
+  {
+    "en": "If the radius of a sphere is 3 cm, find its surface area. (Use π = 3.14)",
+    "bn": "একটি গোলকের ব্যাসার্ধ ৩ সেমি হলে, এর পৃষ্ঠতলের ক্ষেত্রফল কত? (π = ৩.১৪ ব্যবহার করো)"
+  },
+  {
+    "en": "How many degrees are in the sum of the interior angles of a hexagon?",
+    "bn": "একটি ষড়ভুজের অন্তঃস্থ কোণগুলোর সমষ্টি কত ডিগ্রি?"
+  },
+  {
+    "en": "A car travels 300 km in 5 hours. What is its speed in m/s?",
+    "bn": "একটি গাড়ি ৫ ঘণ্টায় ৩০০ কিমি পথ অতিক্রম করে। মিটার/সেকেন্ডে এর গতিবেগ কত?"
+  },
+  {
+    "en": "Find the simple interest on $4000 at 7% per annum for 2 years.",
+    "bn": "৪০০০ টাকার ওপর বার্ষিক ৭% হার সুদে ২ বছরের সরল সুদ কত?"
+  },
+  {
+    "en": "If x + y = 8 and x - y = 4, find the value of xy.",
+    "bn": "যদি x + y = ৮ এবং x - y = ৪ হয়, তবে xy এর মান কত?"
+  },
+  {
+    "en": "What is the perimeter of an equilateral triangle with a side of 10 cm?",
+    "bn": "১০ সেমি বাহু বিশিষ্ট একটি সমবাহু ত্রিভুজের পরিসীমা কত?"
+  },
+  {
+    "en": "Convert 0.625 into a percentage.",
+    "bn": "০.৬২৫-কে শতকরায় প্রকাশ করো।"
+  },
+  { "en": "Find the HCF of 45 and 75.", "bn": "৪৫ এবং ৭৫ এর গসাগু কত?" },
+  {
+    "en": "What is the area of a square whose diagonal is 12 cm?",
+    "bn": "১২ সেমি কর্ণ বিশিষ্ট একটি বর্গক্ষেত্রের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "If a tap can fill a tank in 10 hours, what part of the tank is filled in 1 hour?",
+    "bn": "একটি কল দিয়ে একটি ট্যাংক ১০ ঘণ্টায় পূর্ণ হলে, ১ ঘণ্টায় ট্যাংকটির কত অংশ পূর্ণ হবে?"
+  },
+  {
+    "en": "Find the median of the following numbers: 10, 15, 20, 25, 30, 35, 40.",
+    "bn": "১০, ১৫, ২০, ২৫, ৩০, ৩৫, ৪০ সংখ্যাগুলোর মধ্যক নির্ণয় করো।"
+  },
+  { "en": "What is the value of log₂ 64?", "bn": "log₂ 64 এর মান কত?" },
+  {
+    "en": "A rectangle has a length of 15 cm and a diagonal of 17 cm. Find its width.",
+    "bn": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ১৫ সেমি এবং কর্ণ ১৭ সেমি হলে, এর প্রস্থ কত?"
+  },
+  {
+    "en": "If the ratio of the areas of two squares is 16:25, find the ratio of their sides.",
+    "bn": "দুটি বর্গক্ষেত্রের ক্ষেত্রফলের অনুপাত ১৬:২৫ হলে, তাদের বাহুর অনুপাত কত?"
+  },
+  {
+    "en": "If the circumference of a circle is 88 cm, find its radius. (Use π = 22/7)",
+    "bn": "একটি বৃত্তের পরিধি ৮৮ সেমি হলে, এর ব্যাসার্ধ কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "What is the area of an equilateral triangle with a side of 4 cm?",
+    "bn": "৪ সেমি বাহু বিশিষ্ট একটি সমবাহু ত্রিভুজের ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "Find the value of (x + 3)(x - 3) using algebraic identities.",
+    "bn": "বীজগাণিতিক সূত্র ব্যবহার করে (x + 3)(x - 3) এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "A shopkeeper buys an item for $80 and sells it for $100. What is the profit percentage?",
+    "bn": "একজন দোকানদার ৮০ টাকায় একটি দ্রব্য কিনে ১০০ টাকায় বিক্রি করলেন। তার শতকরা লাভের হার কত?"
+  },
+  {
+    "en": "Find the volume of a cylinder with a radius of 7 cm and a height of 5 cm. (Use π = 22/7)",
+    "bn": "৭ সেমি ব্যাসার্ধ এবং ৫ সেমি উচ্চতা বিশিষ্ট একটি সিলিন্ডারের আয়তন নির্ণয় করো। (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "What is the sum of the first 15 natural numbers?",
+    "bn": "প্রথম ১৫টি স্বাভাবিক সংখ্যার সমষ্টি কত?"
+  },
+  {
+    "en": "If 10% of a number is 50, what is 25% of that same number?",
+    "bn": "কোনো সংখ্যার ১০% যদি ৫০ হয়, তবে ওই সংখ্যার ২৫% কত?"
+  },
+  {
+    "en": "Find the length of the diagonal of a cube whose side is 5 cm.",
+    "bn": "৫ সেমি বাহু বিশিষ্ট একটি ঘনকের কর্ণের দৈর্ঘ্য নির্ণয় করো।"
+  },
+  {
+    "en": "The ratio of two numbers is 3:4 and their LCM is 120. Find the numbers.",
+    "bn": "দুটি সংখ্যার অনুপাত ৩:৪ এবং তাদের লসাগু ১২০। সংখ্যা দুটি কী কী?"
+  },
+  {
+    "en": "What is the value of 5! (5 factorial)?",
+    "bn": "5! (৫ ফ্যাক্টোরিয়াল) এর মান কত?"
+  },
+  {
+    "en": "Find the area of a rhombus whose diagonals are 16 cm and 12 cm.",
+    "bn": "একটি রম্বসের কর্ণদ্বয় ১৬ সেমি এবং ১২ সেমি হলে এর ক্ষেত্রফল কত?"
+  },
+
+  {
+    "en": "If x + y = 7 and x - y = 3, find the value of x² - y².",
+    "bn": "যদি x + y = ৭ এবং x - y = ৩ হয়, তবে x² - y² এর মান কত?"
+  },
+  {
+    "en": "What is the probability of drawing an Ace from a well-shuffled deck of 52 cards?",
+    "bn": "৫২ তাসের একটি বান্ডিল থেকে একটি টেক্কা (Ace) পাওয়ার সম্ভাবনা কত?"
+  },
+  {
+    "en": "A man covers 10 km in 2 hours. What is his speed in meters per second?",
+    "bn": "এক ব্যক্তি ২ ঘণ্টায় ১০ কিমি পথ অতিক্রম করেন। মিটার পার সেকেন্ডে তার গতিবেগ কত?"
+  },
+  {
+    "en": "Find the value of x in the equation: 2x/3 + 4 = 10.",
+    "bn": "2x/3 + 4 = 10 সমীকরণে x এর মান কত?"
+  },
+  {
+    "en": "What is the measure of each exterior angle of a regular decagon?",
+    "bn": "একটি সুষম দশভুজের প্রতিটি বহিঃস্থ কোণের মান কত?"
+  },
+  {
+    "en": "Find the average of the first five multiples of 7.",
+    "bn": "৭ এর প্রথম পাঁচটি গুণিতকের গড় নির্ণয় করো।"
+  },
+  {
+    "en": "If the base of a triangle is doubled and the height is halved, how does the area change?",
+    "bn": "একটি ত্রিভুজের ভূমি দ্বিগুণ এবং উচ্চতা অর্ধেক করা হলে, ক্ষেত্রফলের কী পরিবর্তন হবে?"
+  },
+  { "en": "What is the value of (2³)²?", "bn": "(২³)² এর মান কত?" },
+  {
+    "en": "Convert the fraction 7/20 into a percentage.",
+    "bn": "৭/২০ ভগ্নাংশটিকে শতকরায় প্রকাশ করো।"
+  },
+  {
+    "en": "What is the remainder when 2³¹ is divided by 5?",
+    "bn": "২³¹ কে ৫ দ্বারা ভাগ করলে ভাগশেষ কত হবে?"
+  },
+  {
+    "en": "A shopkeeper sells two watches for $99 each. On one he gains 10% and on the other he loses 10%. What is his overall profit or loss percentage?",
+    "bn": "এক দোকানদার দুটি ঘড়ি প্রতিটি ৯৯ ডলারে বিক্রি করে। একটিতে তার ১০% লাভ এবং অন্যটিতে ১০% ক্ষতি হয়। তার সামগ্রিক লাভ বা ক্ষতির শতকরা হার কত?"
+  },
+  {
+    "en": "Find the area of a rhombus whose diagonals are 16 cm and 12 cm.",
+    "bn": "একটি রম্বসের কর্ণদ্বয় ১৬ সেমি ও ১২ সেমি হলে, এর ক্ষেত্রফল নির্ণয় করো।"
+  },
+  {
+    "en": "If 2ˣ = 8ʸ⁺¹ and 9ʸ = 3ˣ⁻⁹, find the value of x + y.",
+    "bn": "যদি ২ˣ = ৮ʸ⁺¹ এবং ৯ʸ = ৩ˣ⁻⁹ হয়, তবে x + y এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "A person walks at 5 km/h for 2 hours, then at 4 km/h for 3 hours. What is the average speed for the entire journey?",
+    "bn": "একজন ব্যক্তি ৫ কিমি/ঘণ্টা বেগে ২ ঘণ্টা এবং ৪ কিমি/ঘণ্টা বেগে ৩ ঘণ্টা হাঁটে। সম্পূর্ণ যাত্রার গড় গতি কত?"
+  },
+  {
+    "en": "What is the greatest common divisor (GCD) of 255 and 867?",
+    "bn": "২৫৫ এবং ৮৬৭ এর গরিষ্ঠ সাধারণ গুণনীয়ক (গসাগু) কত?"
+  },
+  {
+    "en": "A cylinder has a curved surface area of 2640 cm² and height of 30 cm. What is its radius? (Use π = 22/7)",
+    "bn": "একটি সিলিন্ডারের বক্রতলের ক্ষেত্রফল ২৬৪০ বর্গসেমি এবং উচ্চতা ৩০ সেমি। এর ব্যাসার্ধ কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "Simplify: log₁₀1000 - log₁₀100 + log₁₀10",
+    "bn": "সরলীকরণ করো: log₁₀1000 - log₁₀100 + log₁₀10"
+  },
+  {
+    "en": "Three numbers are in the ratio 2:3:4. The sum of their cubes is 33957. Find the largest number.",
+    "bn": "তিনটি সংখ্যার অনুপাত ২:৩:৪। তাদের ঘনগুলোর যোগফল ৩৩৯৫৭। বৃহত্তম সংখ্যাটি নির্ণয় করো।"
+  },
+  {
+    "en": "What is the probability of getting a prime number when a fair die is rolled?",
+    "bn": "একটি নিরপেক্ষ ছক্কা নিক্ষেপ করলে একটি মৌলিক সংখ্যা পাওয়ার সম্ভাবনা কত?"
+  },
+  {
+    "en": "A cone has a base radius of 7 cm and slant height of 25 cm. What is its total surface area? (Use π = 22/7)",
+    "bn": "একটি শঙ্কুর ভূমির ব্যাসার্ধ ৭ সেমি এবং তির্যক উচ্চতা ২৫ সেমি। এর সমগ্রতলের ক্ষেত্রফল কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "Solve for x: 5²ˣ⁻¹ = 125",
+    "bn": "x এর মান নির্ণয় করো: ৫²ˣ⁻¹ = ১২৫"
+  },
+  {
+    "en": "The perimeter of a rectangle is 50 cm. If its length is 15 cm, what is its area?",
+    "bn": "একটি আয়তক্ষেত্রের পরিসীমা ৫০ সেমি। যদি এর দৈর্ঘ্য ১৫ সেমি হয়, তবে এর ক্ষেত্রফল কত?"
+  },
+  {
+    "en": "If 20% of a number is 50, what is 40% of that number?",
+    "bn": "যদি একটি সংখ্যার ২০% হয় ৫০, তবে সংখ্যাটির ৪০% কত?"
+  },
+  {
+    "en": "Find the mean of the first 10 prime numbers.",
+    "bn": "প্রথম ১০টি মৌলিক সংখ্যার গড় নির্ণয় করো।"
+  },
+  {
+    "en": "A can complete a work in 12 days, B in 15 days. They work together for 4 days. What fraction of work is left?",
+    "bn": "A একটি কাজ ১২ দিনে, B ১৫ দিনে শেষ করে। তারা একত্রে ৪ দিন কাজ করে। কত অংশ কাজ বাকি থাকে?"
+  },
+  {
+    "en": "What is the value of sin 60° × cos 30°?",
+    "bn": "sin ৬০° × cos ৩০° এর মান কত?"
+  },
+  {
+    "en": "A sum of $800 amounts to $920 in 3 years at simple interest. What is the rate of interest?",
+    "bn": "৮০০ ডলার ৩ বছরে সরল সুদে ৯২০ ডলার হয়। সুদের হার কত?"
+  },
+  {
+    "en": "Factorize: x³ - 27",
+    "bn": "উৎপাদকে বিশ্লেষণ করো: x³ - ২৭"
+  },
+  {
+    "en": "The difference between the circumference and radius of a circle is 37 cm. What is the radius? (Use π = 22/7)",
+    "bn": "একটি বৃত্তের পরিধি এবং ব্যাসার্ধের পার্থক্য ৩৭ সেমি। ব্যাসার্ধ কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "If 3ˣ = 9ʸ = 27ᶻ and xyz = 288, find the value of 2x + 3y + z.",
+    "bn": "যদি ৩ˣ = ৯ʸ = ২৭ᶻ এবং xyz = ২৮৮ হয়, তবে ২x + ৩y + z এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "A man buys 10 apples for $8 and sells 8 apples for $10. What is his profit percentage?",
+    "bn": "এক ব্যক্তি ৮ ডলারে ১০টি আপেল কিনে ১০ ডলারে ৮টি আপেল বিক্রি করে। তার লাভের শতকরা হার কত?"
+  },
+  {
+    "en": "What is the smallest perfect square number greater than 200?",
+    "bn": "২০০ এর চেয়ে বড় সবচেয়ে ছোট পূর্ণবর্গ সংখ্যা কত?"
+  },
+  {
+    "en": "The area of a sector of a circle with angle 60° is 66 cm². What is the radius? (Use π = 22/7)",
+    "bn": "একটি বৃত্তের ৬০° কোণ বিশিষ্ট একটি বৃত্তকলার ক্ষেত্রফল ৬৬ বর্গসেমি। ব্যাসার্ধ কত? (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "Solve: (x + 3)/(x - 2) = 4/3",
+    "bn": "সমাধান করো: (x + ৩)/(x - ২) = ৪/৩"
+  },
+  {
+    "en": "What is the sum of all interior angles of a decagon?",
+    "bn": "একটি দশভুজের সকল অন্তঃস্থ কোণের সমষ্টি কত?"
+  },
+  {
+    "en": "A bag contains 4 red, 3 blue and 5 green balls. If two balls are drawn at random, what is the probability that both are of different colors?",
+    "bn": "একটি ব্যাগে ৪টি লাল, ৩টি নীল এবং ৫টি সবুজ বল আছে। দৈবভাবে দুটি বল তোলা হলে উভয় ভিন্ন রঙের হওয়ার সম্ভাবনা কত?"
+  },
+  {
+    "en": "Find the length of the arc of a circle with radius 21 cm and central angle 120°. (Use π = 22/7)",
+    "bn": "ব্যাসার্ধ ২১ সেমি এবং কেন্দ্রীয় কোণ ১২০° বিশিষ্ট একটি বৃত্তের চাপের দৈর্ঘ্য নির্ণয় করো। (π = ২২/৭ ব্যবহার করো)"
+  },
+  {
+    "en": "If x + 1/x = 5, find the value of x² + 1/x².",
+    "bn": "যদি x + ১/x = ৫ হয়, তবে x² + ১/x² এর মান নির্ণয় করো।"
+  },
+  {
+    "en": "A train 200 m long passes a platform 300 m long in 25 seconds. What is its speed in km/h?",
+    "bn": "২০০ মিটার লম্বা একটি ট্রেন ৩০০ মিটার লম্বা প্ল্যাটফর্ম ২৫ সেকেন্ডে অতিক্রম করে। এর গতি কিমি/ঘণ্টায় কত?"
+  },
+  {
+    "en": "If the side of a square is 15 cm, what is its perimeter?",
+    "bn": "একটি বর্গক্ষেত্রের বাহুর দৈর্ঘ্য ১৫ সেমি হলে, এর পরিসীমা কত?"
+  },
+  {
+    "en": "Find the value of x: 5x−7=3x+9.",
+    "bn": "x এর মান নির্ণয় করো: 5x−7=3x+9।"
+  },
+  {
+    "en": "What is the area of a circle with a radius of 10 cm? (Use π=3.14)",
+    "bn": "১০ সেমি ব্যাসার্ধ বিশিষ্ট একটি বৃত্তের ক্ষেত্রফল কত? (π=৩.১৪ ব্যবহার করো)"
+  },
+  {
+    "en": "A person buys a phone for $1200 and sells it for $1500. What is the profit percentage?",
+    "bn": "এক ব্যক্তি ১২০০ টাকায় একটি ফোন কিনে ১৫০০ টাকায় বিক্রি করলেন। তার শতকরা লাভের হার কত?"
+  },
+  {
+    "en": "Find the LCM of 15, 20, and 30.",
+    "bn": "১৫, ২০ এবং ৩০ এর লসাগু (LCM) নির্ণয় করো।"
+  },
+  {
+    "en": "If x+y=15 and x−y=5, find the value of x and y.",
+    "bn": "যদি x+y=১৫ এবং x−y=৫ হয়, তবে x ও y এর মান কত?"
+  },
+  {
+    "en": "What is the sum of the angles in a quadrilateral?",
+    "bn": "একটি চতুর্ভুজের চারটি কোণের সমষ্টি কত?"
+  },
+  {
+    "en": "Convert 45% into a fraction in its simplest form.",
+    "bn": "৪৫% কে লঘিষ্ঠ ভগ্নাংশে প্রকাশ করো।"
+  },
+  {
+    "en": "Find the volume of a cube whose edge is 3 cm.",
+    "bn": "৩ সেমি বাহু বিশিষ্ট একটি ঘনকের আয়তন নির্ণয় করো।"
+  },
+  {
+    "en": "Find the average of 10, 20, 30, 40, and 50.",
+    "bn": "১০, ২০, ৩০, ৪০ এবং ৫০ এর গড় নির্ণয় করো।"
   }
 ]
