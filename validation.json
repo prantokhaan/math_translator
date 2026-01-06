@@ -1,0 +1,34 @@
+[
+    {
+        "en": "Which is the least number of five digits with which when 9 is added the resulting sum is divisible by both 18 and 24.",
+        "bn": "পাঁচ অঙ্কের কোন ক্ষুদ্রতম সংখ্যার সাথে ৯ যোগ করলে যোগফল ১৮ এবং ২৪ দ্বারা বিভাজ্য হবে। "
+    },
+    {
+        "en": "Subrata writes a letter to Ruponti every day (in successive intervals of 24 hours) from Korea. But  ruponti receives the letters in intervals of 25 hours. What is the number of the letter Ruponti recieves on the 25th day?",
+        "bn": "সুব্রত কোরিয়া থেকে রুপন্তিকে প্রতিদিন (২৪ ঘণ্টা পরপর) একটি চিঠি লেখে। তবে রুপন্তি চিঠিগুলো ২৫ ঘণ্টা পরপর পায়। রুপন্তি ২৫ তম দিনে যে চিঠিটি পায় সেটি সুব্রতর পাঠানো কত নম্বর চিঠি? "
+    },
+    {
+        "en": "Write a number in a paper and hold the paper upside down. If what you get is exacctly same as the number before rotation then that number is called 'Beautiful'. Example: 986 is a beautiful number. Find out the largest 5 digit beautiful number. ",
+        "bn": "কাগজে একটি সংখ্যাকে ইংরেজিতে লিখ। এবার কাগজটিকে উলটো করে ধরো (উপরের দিকটা নিচে নিয়ে আসো)। এরপর যেটা পাওয়া গেল সেটা যদি মূল সংখ্যার সমান হয় তাহলে আমরা এটাকে একটা 'সুন্দর সংখ্যা' বলবো। যেমন 986 একটি সুন্দর সংখ্যা। পাঁচ অংকের সবচেয়ে বড় সুন্দর সংখ্যাটা কত? "
+    },
+    {
+        "en": "When Tanvir climbed the Tajingdong mountain, on his way to the top he saw it was raining 11 times. At Tajindong, on a rainy day, it rains either in the morning or in the afternoon; but it never rains twice in the same day. On his way, Tanvir spent 16 mornings and 13 afternoons without rain. How many days did it take for Tanvir to climb the Tajindong mountain in total?",
+        "bn": "তানভীর তাজিংডং পাহাড়ে উঠার সময় মোট ১১ দিন বৃষ্টি হতে দেখেছে। বৃষ্টির দিন হয় সকালে না হয় বিকালে বৃষ্টি হয়, তবে একই দিনে সকালে ও বিকালে বৃষ্টি হয় না। তানভীর মোট ১৬ টি সকাল এবং ১৩ টি বিকাল বৃষ্টি ছাড়া কাটিয়ে থাকে তাহলে তাজিংডং পাহাড়ে উঠতে তার কতদিন সময় লেগেছে?"
+    },
+    {
+        "en": "Last year Rubai's age was a multiple of 7; this year it's a multiple of 5. After how many years his age will be 20?",
+        "bn": "গত বছর রুবাইয়ের বয়স ৭ এর গুণিতক ছিল আর এবছর তা ৫ এর গুণিতক হয়েছে। আর কত বছর পর রুবাইয়ের বয়স ২০ বছর হবে? "
+    },
+    {
+        "en": "Imagine, you have 256 boxes with different weights each. You want to take out the most weighted 2 boxes among them. You can compare only 2 boxes at a time. What is the least number of times you need to compare among the boxes, to get the required 2 boxes?",
+        "bn": "ধরো, তোমার কাছে ২৫৬ টি বাক্স রয়েছে যেগুলোর প্রত্যেকটির ওজন একে অপরের থেকে ভিন্ন। তুমি বাক্স গুলো থেকে সবচেয়ে বেশি ওজনের ২টি বাক্স বের করতে চাও। তুমি একই সাথে কেবলমাত্র দুইটি বাক্সের মধ্যে তুলনা করতে পারবে। সর্বনিম্ন কতগুলো তুলনার মাধ্যমে তুমি সবচেয়ে বেশি ওজনের দুইটি বাক্স খুঁজে পাবে?"
+    },
+    {
+        "en": "A small country has a very simple language. People there have only two letters and all their words have exactly seven letters. Calculate the maximum number of words people can use in that country.",
+        "bn": "একটি ছোট দেশের খুবই সাধারণ একটি ভাষা রয়েছে। সেখানের মানুষজন শুধুমাত্র দুইটি অক্ষর রয়েছে এবং একটি শব্দে হুবহু ৭টি অক্ষর থাকে। সেই দেশের একজন ব্যাক্তি মোট কতগুলো শব্দ ব্যাবহার করতে পারবে? "
+    },
+    {
+        "en": "How many numbers are there from 1 to 1600 which maintain these conditions: when divided by 5 the remainder is 3 and when divided by 7 the remainder is 2?",
+        "bn": "১ থেকে ১৬০০ পর্যন্ত কতটি সংখ্যা আছে যাদেরকে ৫ দ্বারা ভাগ করলে ৩ ভাগশেষ থাকে এবং ৭ দ্বারা ভাগ করলে ২ ভাগশেষ থাকে?"
+    }
+]

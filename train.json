@@ -1,0 +1,146 @@
+[
+    {
+        "en": " If the product of two consecutive positive integers is 10712, then how many factors does the smaller integer have?",
+        "bn": "দুইটি ক্রমিক ধনাত্বক পূর্ণসঙ্খ্যার গুণফল ১০৭১২ হলে, ছোট সংখ্যাটির উৎপাদক কয়টি?"
+    },
+    {
+        "en": "Tahmid, Juty and Niloy are playng a fun card game where cards named A-J are of 4 different colors and thus, a total of 40 cards. As per the rules of the game, each person takes 2 cards and if that 2 cards are of the same name, he will get points. First, Tahmid and Niloy take 2 cards each and see that all 4 cards are different. Now, the probability for Juty to get points can be written as m/n, where m and n care co-prime. What is the value of m+n?",
+        "bn": "তাহমিদ, জ্যোতি ও নিলয় একটি মজার কার্ড গেম খেলছে যেখানে A-J পর্যন্ত নামে লেখা। প্রতিটি নামের কার্ড ৪টি ভিন্ন রঙের করে মোট ৪০ টি কার্ড রয়েছে। খেলার নিয়মে প্রত্যেকে ২ টি করে কার্ড নিবে এবং ২ টি কার্ড একই নামের হলে সে পয়েন্ট পাবে। প্রথমে তাহমিদ ও নিলয় ২ টি কোকরে কার্ড নিলো এবং দেখলো ৪টি কার্ডই ভিন্ন ভিন্ন। এখন জ্যোতির পয়েন্ট পাওয়ার সম্ভাবনাকে m/n আকারে লেখা যায়, যেখানে m ও n পরস্পর সহমৌলিক সংখ্যা। m+n এর মান কত?"
+    },
+    {
+        "en": "The sum of three consequent terms of a geomtric series is 24*4/5 and multiplication is 64. If the common ratio is 1/5, then determine the sum to infinity of the series.",
+        "bn": "একটি গুণোত্তর ধারার তিনটি ক্রমিক পদের সমষ্টি ২৪(৪/৫) এবং গুণফল ৬৪। সাধারণ অনুপার ১/৫ হলে ধারাটির অসীমতক সমষ্টি নির্ণয় করো।"
+    },
+    {
+        "en": "1/2 of a property is distributed among 3 brothers; 1/3 of the property is distributed among 2 sisters. Mother receives 3/4 of the rest property. The remaining property has been donated for development of a school, the valuation of which is Taka 70,000.00. What is the valuation of the whole property?",
+        "bn": "একটি সম্পত্তির ১/২ অংশ ৩ ভাইয়ের মাঝে সমান ভাগে ভাগ করা হল। ১/৩ অংশ ২ বোনের মাঝে সমান ভাগে ভাগ করে দেয়া হলো। বাকী অংশের ৩/৪ অংশ মা পেল। অবশিষ্টাংশ একটি স্কুলের উন্নয়নের জন্য দান করা হলো যার মূল্য হলো ৭০,০০০ টাকা। মোট সম্পত্তির মূল্য কত? "
+    },
+    {
+        "en": "In a certain year, January had exactly four Tuesdays and four Saturdays. On what day did January 1 fall that year?",
+        "bn": "কোন এক বছরের জানুয়ারি মাসে চারটি মঙ্গলবার এবং চারটি শনিবার ছিল। ঐ বছরের জানুয়ারির এক তারিখ কি বার ছিল?"
+    },
+    {
+        "en": "One day, you wanted to have som date juice. But for that you have to go to your village. The only method of transportation is to take the bus. One day you went to the village, drank 4 glasses of juice and returned home. Your calculated that your total expense was 132 taka. Another day you along with your friend went to your village and had a total of 10 glasses of juice and came back to your home. That day your total expense was 294 taka. What is the bus fare from your house to you village?",
+        "bn": "একদিন তোমার মনে হলো, তুমি খেজুরের রস খেতে চাও। কিন্তু তা খাওয়ার জন্য তোমাকে গ্রামে যেতে হবে। তোমার বাসা হতে গ্রামে আসা যাওয়ার একমাত্র মাধ্যম হলো বাস। একদিন তুমি বেরইয়ে পড়লে এবং সেখানে ৪ গ্লাস রস খেয়ে বাসায় ফিরে এসে দেখলে তোমার ১৩২ টাকা খরচ হলো। আরেকদিন তুমি তোমার বন্ধুর সাথে গিয়ে দুইজন মিলে ১০ গ্লাস রস খেলে এবং ফিরে এসে দেখলে তোমাদের মোট ২৯৪ টাকা খরচ হয়েছে। তোমার বাসা হতে গ্রামে যাওয়ার বাসভাড়া কত? "
+    },
+    {
+        "en": "A magician gave you some pens on the first day. AFter that every day the magician gave twice as many pens as he gave the precious day. If you have a total of 60 pens on the 4th day, then how many pens did the magician give you on the first day?",
+        "bn": "তোমাকে এক জাদুকর প্রথমদিন কিছু সংখ্যক কলম দিলো। এরপর থেকে জাদুকর প্রতিদিন তোমাকে আগের দিন দেওয়া কলম সংখ্যার দ্বিগুণ সংখ্যক কলম দেয়। তুমি চতুর্থ দিন দেখলে যে তোমার কাছে ৬০ টি কলম আছে, তাহলে প্রথমদিন তোমাকে জাদুকর কতগুলো কলম দিয়েছিলো?"
+    },
+    {
+        "en": "Four corner points of a quadrilateral are P(5, 2), Q(-3, 2), R(4, -1) and S(-2, -1). Determine the area of that portion of quadrilateral PQRS which resides in the second quadrant.",
+        "bn": "একটি চতুর্ভুজের চারটি শীর্ষ বিন্দু হলো P(5, 2), Q(-3, 2), R(4, -1) এবং S(-2, -1) PQRS চতুর্ভুজের যে অংশ দ্বিতীয় চতুর্ভাগে অবস্থান করে তার ক্ষেত্রফল নির্ণয় কর। "
+    },
+    {
+        "en": "A definite amount of water is there in a water tank. There are three pipes connected to that tank: 5% of the definite amount of water can enter into the tank through the 1st pipe, 3% of the definite amount of water can come out from the tank through each of the 2nd and 3rd pipes.",
+        "bn": ""
+    },
+    {
+        "en": "Count the objects: If you have 3 red apples and 2 green apples, how many apples are there?",
+        "bn": "বস্তুগুলো গণনা করো: যদি তোমার কাছে ৩টি লাল আপেল এবং ২টি সবুজ আপেল থাকে, তাহলে কয়টি আপেল আছে?"
+    },
+    {
+        "en": "What will come next? 2, 4, 6, 8, __",
+        "bn": "এরপর কী আসবে? ২, ৪, ৬, ৮, ___"
+    },
+    {
+        "en": "Which one is bigger? 7 or 4?",
+        "bn": "কোনটি বড়? ৭ না ৪?"
+    },
+    {
+        "bn": "১৫ + ৭ কত?",
+        "en": "How much is 15 + 7?"
+    },
+    {
+        "en": " If the clock shows 3:30, how much after 30 minutes?",
+        "bn": " যদি ঘড়িতে ৩:৩০ দেখায়, তাহলে ৩০ মিনিট পর কত বাজে?"
+    },
+    {
+        "en": "Sara has 24 stickers. He gives 8 to his friend. How many stickers are left with him?",
+        "bn": "সারার কাছে ২৪টি স্টিকার আছে। সে তার বন্ধুকে ৮টি দেয়। তার কাছে আর কতটি স্টিকার বাকি আছে?"
+    },
+    {
+        "en": "7 × 8 how much?",
+        "bn": "৭ × ৮ কত?"
+    },
+    {
+        "en": "How many parts are left after eating 2 pizza out of 8 pizzas?",
+        "bn": "৮টি পিৎজার মধ্যে ২টি পিৎজা খেলে কত অংশ অবশিষ্ট থাকে?"
+    },
+    {
+        "en": "What is the area of a rectangle with 6 units long and 4 units wide?",
+        "bn": "৬ ইউনিট লম্বা এবং ৪ ইউনিট প্রস্থ বিশিষ্ট একটি আয়তক্ষেত্রের ক্ষেত্রফল কত?"
+    },
+    {
+        "en": "What is the volume of a cube with 3 sides?",
+        "bn": "৩টি বাহু বিশিষ্ট একটি ঘনকের আয়তন কত?"
+    },
+    {
+        "en": " If the pattern is 5, 8, 11, 14, then what is the rule?",
+        "bn": "যদি প্যাটার্নটি ৫, ৮, ১১, ১৪ হয়, তাহলে নিয়মটি কী?"
+    },
+    {
+        "en": "A number that has no number of its own?",
+        "bn": "এমন একটি সংখ্যা যার নিজস্ব কোন সংখ্যা নেই?"
+    },
+    {
+        "en": "Name the only even prime number?",
+        "bn": "একমাত্র জোড় মৌলিক সংখ্যার নাম বল?"
+    },
+    {
+        "en": "What is the circumference of the circle called?",
+        "bn": "বৃত্তের পরিধিকে কী বলা হয়?"
+    },
+    {
+        "en": "What is the actual net number after 7?",
+        "bn": "7 এর পর প্রকৃত নেট সংখ্যা কত?"
+    },
+    {
+        "en": "What is equal if you divide 53 by four?",
+        "bn": "53 কে চার দিয়ে ভাগ করলে সমান কত?"
+    },
+    {
+        "en": "What is pi, a rational or irrational number?",
+        "bn": "পাই কী, একটি মূলদ বা অমূলদ সংখ্যা?"
+    },
+    {
+        "en": "What is the most popular lucky number between 1-9?",
+        "bn": "1-9 এর মধ্যে সবচেয়ে জনপ্রিয় ভাগ্যবান সংখ্যা কোনটি?"
+    },
+    {
+        "en": "How many seconds are there in a day?",
+        "bn": "একদিনে কত সেকেন্ড থাকে?"
+    },
+    {
+        "en": "9*N equals 108. N what?",
+        "bn": "9*N সমান 108. N কী?"
+    },
+    {
+        "en": "A picture that can be seen in three dimensions?",
+        "bn": "এমন একটি ছবি যা ত্রিমাত্রিকভাবেও দেখা যায়?"
+    },
+    {
+        "en": "What comes before the quadrillion?",
+        "bn": "কোয়াড্রিলিয়নের আগে কী আসে?"
+    },
+    {
+        "en": "Which number is considered as 'magical number'?",
+        "bn": "কোন সংখ্যাটিকে 'ম্যাজিকাল সংখ্যা' হিসেবে বিবেচনা করা হয়?"
+    },
+    {
+        "en": "What day is Pi Day?",
+        "bn": "পাই দিবস কোন দিন?"
+    },
+    {
+        "en": "'=' Who discovered the equal of the sign?",
+        "bn": " '=' চিহ্নের সমান কে আবিষ্কার করেন?"
+    },
+    {
+        "en": "The initial name of zero?",
+        "bn": "শূন্যের প্রাথমিক নাম?"
+    },
+    {
+        "en": "Who were the first people to use negative numbers?",
+        "bn": "নেতিবাচক সংখ্যা ব্যবহার করা প্রথম ব্যক্তি কারা?"
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "en": "Payel went to Dinajpur for vacation. He stayed there for 2 weeks and 3 days. Then how many days did he stay there?",
+        "bn": "পায়েল ছুটিতে দিনাজপুরে বেড়াতে গেলো। সেখানে সে ২ সপ্তাহ ৩ দিন অবস্থান করে। তাহলে সে মোট কতদিন দিনাজপুরে অবস্থান করে?"
+    },
+    {
+        "en": "What is the summation of all the roots of the equation x^2022 = 1?",
+        "bn": "x^2022 = 1 এর যতগুলো মূল আছে, তাদের যোগফল কত?"
+    },
+    {
+        "en": "Which is the smallest positive integer that can be written as the product of two cubic integers?",
+        "bn": "কোন ক্ষুদ্রতম সংখ্যাকে দুটি ধনাত্মক পূর্ণসংখ্যার ঘনের গুণফল আকারে লেখা যায়?"
+    },
+    {
+        "en": "What is the difference between the largest and smallest three-digit numbers that can be constructed by using the digits 1,2,4,0?",
+        "bn": "1,2,4,0 অঙ্কগুলো একবার ব্যবহার করে তিন অঙ্কের সবচেয়ে বড় ও সবচেয়ে ছোট সংখ্যার পার্থক্য কত?"
+    },
+    {
+        "en": "How many two-digit positive integers with distinct digits are there which are divisible by 6?",
+        "bn": "দুই অঙ্কের কতগুলো ধনাত্মক পূর্ণসংখ্যা আছে যারা 6 দ্বারা বিভাজ্য এবং অঙ্কগুলো ভিন্ন ভিন্ন?"
+    },
+    {
+        "en": "Find the smallest positive integer which has the same number of factors as 2022.",
+        "bn": "সবচেয়ে ছোট ধনাত্মক পূর্ণসংখ্যা বের কর যার 2022 এর সমান সংখ্যক উৎপাদক আছে।"
+    },
+    {
+        "en": "There are 5 Thursdays and 4 Saturdays in the month of February in a year. Find the date of the first Monday of March of that year?",
+        "bn": "কোন এক সালের ফেব্রুয়ারি মাসে 5টি বৃহস্পতিবার ও 4টি শনিবার আছে। ঐ বছরের মার্চ মাসের প্রথম সোমবার কত তারিখ হবে?"
+    },
+    {
+        "en": "Aiyub vai loves to eat apples. He eats apples in an interesting way. On day 1, he eats 1 apple; on day 2, 2 apples; on day 3, 3 apples. From day N onwards, he eats N more apples than he ate 3 days before. How many more apples does he eat on day 99 than on day 98?",
+        "bn": "আইয়ুব ভাই আপেল খেতে ভালোবাসেন। তিনি খুব চমকপ্রদ উপায়ে আপেল খান। আপেল কেনার পর ১ম দিনে তিনি 1 টি আপেল খান, ২য় দিনে খান 2 টি, ৩য় দিনে খান 3 টি। এরপরের দিনগুলোতে তিনি এমনভাবে আপেল খান যাতে N নম্বর দিনে তার খাওয়া আপেলের সংখ্যা তার 3 দিন আগে খাওয়া আপেলের সংখ্যার চেয়ে N বেশি হয়। তাহলে তিনি 99 তম দিনে 98 তম দিনের চেয়ে কয়টি আপেল বেশি খাবেন?"
+    },
+    {
+        "en": "Tahmid writes a positive integer on the board. The number is only made of the digit 𝟐 and it is divisible by the number 𝟔𝟔𝟔𝟔. How many 𝟐's are there in the number if the number written by Tahmid is the smallest among all possible numbers?",
+        "bn": "তাহমিদ বোর্ডে একটি ধনাত্মক পূর্ণসংখ্যা লিখলো। যার প্রতিটি অঙ্ক 2 এবং সংখ্যাটি 6666 দ্বারা বিভাজ্য। এমন সব সংখ্যার মধ্যে তাহমিদের লেখা সংখ্যাটি সবচেয়ে ছোট হলে, সংখ্যাটিতে কতগুলো 2 আছে?"
+    },
+    {
+        "en": "Tithi wakes up at 9 a.m, then Tithi studies for 2 hours, takes a bath for 1 hour and then has lunch for 1 hour. How many hours are left before 9 am tomorrow?",
+        "bn": "তিথি সকাল ৯টায় ঘুম থেকে উঠে, এরপর ২ ঘণ্টা পড়াশুনা করে, তারপর ১ ঘণ্টা গোসল করে, তারপর ১ ঘণ্টায় দুপুরের খাবার খায়। পরেরদিন সকাল ৯টার আগে তিথির কাছে কত ঘণ্টা বাকি থাকবে?"
+    },
+    {
+        "en": "In a school, all boys shake hands with boys and all girls shake hands with girls. If boys have 130 more handshakes than girls and the number of boys is 5 more than girls, what is the number of boys?",
+        "bn": "একটি বিদ্যালয়ের সকল ছাত্র তাদের মধ্যে এবং সকল ছাত্রী তাদের মধ্যে করমর্দন করে। ছাত্রদের করমর্দনের সংখ্যা ছাত্রীদের থেকে ১৩০টি বেশি; ছাত্র সংখ্যা ছাত্রী সংখ্যা হতে ৫ জন বেশি হলে ছাত্র সংখ্যা কত?"
+    },
+    {
+        "en": "A rectangular garden is developed in the middle of a 60m*40m rectangular region so that there is a road of 1.5m surrounding the garden. At the rate of Taka 15 per metre how much money is required to give fence surrounding only the garden?",
+        "bn": "৬০মি * ৪০ মি একটি আয়তাকার ক্ষেত্রের মাঝখানে একটি আয়তাকার বাগান তৈরি করা হল যাতে বাগানের চারপাশে ১.৫ মি প্রশস্ত রাস্তা থাকে। ঐ রাস্তার প্রতি মিটার দৈর্ঘের জন্য ১৫ টাকা হারে শুধুমাত্র বাগানটি বেড়া দিতে মোট কত টাকা খরচ হবে?"
+    },
+    {
+        "en": "A quadrilateral bipyramidal shape is obtained by adding 6 midpoints of the surfaces of an equilateral cube. The ratio of the volume of this  bipyramid and the volume of the cube is m/n, hwere m, n are coprime. Now, find the value of m+n.",
+        "bn": "একটি সুষম ঘনকের পৃষগুলোর মধ্যবিন্দু ৬ টি যোগ করে একটি চতুর্ভূজাকার দ্বিপিরামিডীয় আকৃতি পাওয়া গেল। এই দ্বিপিরামিডটির আয়তন ও ঘনকের আয়তনের অনুপাত m/n, যেখানে m, n পরস্পর সহমৌলিক। m+n এর মান নির্ণয় করো। "
+    },
+    {
+        "en": "An isosceles right triangle has an area of 18 cm². If the length of the hypotenuse is a√b, then what is a²+b²?",
+        "bn": "একটি সমদ্বিবাহু সমকোণী ত্রিভুজের ক্ষেত্রফল 18 cm². যদি এর অতিভুজের দৈর্ঘ্য a√b হয়, তবে a² + b² এর মান কত?"
+    }
+]
